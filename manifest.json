@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T04:35:46.252Z",
+  "generated_at": "2026-12-16T04:58:51.240Z",
   "owner": "TsuyoshiKashiwazaki",
   "items": [
     {
@@ -1511,7 +1511,10 @@
         }
       ],
       "html_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-next-gen-images",
-      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-next-gen-images/archive/refs/tags/v1.0.4-dev.zip"
+      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-next-gen-images/archive/refs/tags/v1.0.4-dev.zip",
+      "former_slugs": [
+        "wp-plugin-kashiwazaki-next-gen-images"
+      ]
     },
     {
       "slug": "wp-plugin-kashiwazaki-seo-poll",
@@ -1757,7 +1760,7 @@
       "type": "plugin",
       "name": "Kashiwazaki Seo Rich Preview Manager",
       "latest_version": "1.0.1",
-      "last_updated": "2026-12-16T04:34:33Z",
+      "last_updated": "2026-12-16T04:43:48Z",
       "changelog": "# Changelog\n\nこのプロジェクトのすべての注目すべき変更はこのファイルに記録されます。\n\nフォーマットは [Keep a Changelog](https://keepachangelog.com/ja/1.0.0/) に基づいており、\n[セマンティック バージョニング](https://semver.org/lang/ja/) に準拠しています。\n\n## [1.0.1] - 2026-04-02 — Kashiwazaki SEO OGP Manager から改名・機能拡張\n\n### Added\n- プラグイン名を Kashiwazaki SEO OGP Manager → Kashiwazaki SEO Rich Preview Manager に変更\n- Meta Thumbnail (`<meta name=\"thumbnail\">`) 出力機能を追加\n- PageMap (HTMLコメント形式) 出力機能を追加\n- 全5機能（OGP / Twitter Card / Meta Thumbnail / PageMap / Robots）の一括重複チェック機能を追加\n- 旧プラグイン（Kashiwazaki SEO OGP Manager）の自動無効化＆管理画面通知機能を追加\n- 旧プラグインからのオプション・post meta 自動マイグレーション機能を追加\n- `ksrpm_enable_meta_thumbnail_output` フィルターを追加\n- `ksrpm_enable_pagemap_output` フィルターを追加\n- `ksrpm_enable_robots_max_image_output` フィルターを追加\n- `ksrpm_meta_thumbnail_url` フィルターを追加\n- `ksrpm_pagemap_data` フィルターを追加\n\n### Changed\n- 設定画面をカード形式のUIに刷新（トグルスイッチ、SNS / SERP / AIO バッジ）\n- Robots max-image-preview 出力をOGPブロックから独立した出力ブロックに分離\n- Robots max-image-preview のデフォルトをOFFに変更（WordPress 5.7以降はWP本体が自動出力するため）\n- 設定リンクのURLを修正（add_menu_page対応）\n- 全クラスプレフィックスを `KSOM_` → `KSRPM_` に変更\n- 全フィルター / アクションフックプレフィックスを `ksom_` → `ksrpm_` に変更\n- オプション名を `ksom_options` → `ksrpm_options` に変更\n- post metaキープレフィックスを `_ksom_` → `_ksrpm_` に変更\n\n## [1.0.0] - 2025-01-13 — Kashiwazaki SEO OGP Manager として初回リリース\n\n### Added\n- OGP（Open Graph Protocol）タグ出力機能\n- Twitter Card メタタグ出力機能\n- 投稿タイプごとのOGP出力制御\n- 投稿編集画面のOGP Settingsメタボックス（タイトル、説明、画像、タイプ）\n- OGP画像の自動選択（カスタム画像 → アイキャッチ画像 → デフォルト画像）\n- OGP画像の width / height 自動出力\n- article:タグの動的出力（published_time, modified_time, author, section, tag）\n- Robots Meta（max-image-preview:large）出力機能\n- Facebook App ID 対応\n- Twitter ユーザー名（twitter:site）対応\n- デフォルトOGP画像設定\n- 投稿タイプ一括選択機能\n- 日本語ファイル名画像のURLエンコード対応\n- 管理画面の日本語化\n\n[1.0.1]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-rich-preview-manager/compare/v1.0.0...v1.0.1\n[1.0.0]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-rich-preview-manager/releases/tag/v1.0.0\n",
       "is_security": false,
       "versions": [
@@ -1775,7 +1778,10 @@
         }
       ],
       "html_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-rich-preview-manager",
-      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-rich-preview-manager/archive/refs/tags/v1.0.1-dev.zip"
+      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-rich-preview-manager/archive/refs/tags/v1.0.1-dev.zip",
+      "former_slugs": [
+        "wp-plugin-kashiwazaki-seo-ogp-manager"
+      ]
     },
     {
       "slug": "wp-plugin-kashiwazaki-seo-schema-content-type-builder",
@@ -1853,7 +1859,10 @@
         }
       ],
       "html_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-shortcode-collector",
-      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-shortcode-collector/archive/refs/tags/v1.0.3-dev.zip"
+      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-shortcode-collector/archive/refs/tags/v1.0.3-dev.zip",
+      "former_slugs": [
+        "wp-plugin-kashiwazaki-shortcode-collector"
+      ]
     },
     {
       "slug": "wp-plugin-kashiwazaki-seo-sitemap-from-menu",
@@ -2095,7 +2104,10 @@
         }
       ],
       "html_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-xml-vitalcheck",
-      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-xml-vitalcheck/archive/refs/tags/v1.0.1-dev.zip"
+      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-xml-vitalcheck/archive/refs/tags/v1.0.1-dev.zip",
+      "former_slugs": [
+        "wp-plugin-kashiwazaki-xml-vitalcheck"
+      ]
     },
     {
       "slug": "wp-theme-backbone-seo-llmo",
