@@ -9,7 +9,8 @@
  * 実行: GITHUB_TOKEN=... MANIFEST_OWNER=TsuyoshiKashiwazaki node tools/generate-manifest.mjs
  */
 
-import { writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { readFileSync, writeFileSync } from 'node:fs';
 
 const OWNER = process.env.MANIFEST_OWNER || 'TsuyoshiKashiwazaki';
 const TOKEN = process.env.GITHUB_TOKEN || '';
@@ -340,9 +341,165 @@ function compareVersions(a, b) {
 	return A.pre < B.pre ? -1 : 1;
 }
 
+/** 前回生成した manifest.json（無い・壊れていれば null）。 */
+function readPrevious() {
+	try {
+		return JSON.parse(readFileSync(OUT, 'utf8'));
+	} catch {
+		return null;
+	}
+}
+
+/**
+ * manifest.json の git 履歴に一度でも現れた slug。
+ * git が使えない・履歴が無い場合は空集合（Actions では fetch-depth: 0 で全履歴を取得）。
+ */
+function historicalSlugs() {
+	const names = new Set();
+	try {
+		const out = execFileSync('git', ['log', '-p', '--unified=0', '--format=', '--', OUT], {
+			encoding: 'utf8',
+			maxBuffer: 256 * 1024 * 1024,
+			stdio: ['ignore', 'pipe', 'ignore'],
+		});
+		for (const m of out.matchAll(/^[-+]\s*"slug":\s*"([^"]+)"/gm)) {
+			names.add(m[1]);
+		}
+	} catch {
+		// 履歴なしで続行（前回の manifest と各リポジトリの古い版から補う）。
+	}
+	return names;
+}
+
+/**
+ * 旧名を問い合わせ、GitHub の改名転送で指定リポジトリ（数値 ID で照合）に
+ * たどり着くか。fetch は 301 を自動で追う。
+ */
+async function redirectsTo(oldName, repoId) {
+	const res = await fetch(`${API}/repos/${OWNER}/${encodeURIComponent(oldName)}`, { headers: headers() });
+	if (!res.ok) {
+		return false;
+	}
+	const data = await res.json();
+	return !!data && data.id === repoId && String(data.name).toLowerCase() !== String(oldName).toLowerCase();
+}
+
+/** 最も古いバージョンのタグ（無ければ null）。 */
+async function oldestTag(name) {
+	const tags = await api(`/repos/${OWNER}/${encodeURIComponent(name)}/tags?per_page=100`);
+	if (!Array.isArray(tags)) {
+		return null;
+	}
+	let oldest = null;
+	for (const t of tags) {
+		const v = normalizeVersion(t.name);
+		if (v && t.commit && t.commit.sha && (!oldest || compareVersions(v, oldest.version) < 0)) {
+			oldest = { version: v, sha: t.commit.sha };
+		}
+	}
+	return oldest;
+}
+
+/**
+ * 最も古い版のルートにある PHP ファイル名から、改名前のリポジトリ名の候補を作る。
+ * プラグインのメインファイル名は、多くの場合リポジトリ名（または wp-plugin- を除いた名前）と同じ。
+ */
+async function candidatesFromOldestTag(repo) {
+	const out = new Set();
+	const tag = await oldestTag(repo.name);
+	if (!tag) {
+		return out;
+	}
+	const tree = await api(`/repos/${OWNER}/${encodeURIComponent(repo.name)}/git/trees/${tag.sha}`);
+	if (!tree || !Array.isArray(tree.tree)) {
+		return out;
+	}
+	const prefix = /^wp-theme-/i.test(repo.name) ? 'wp-theme-' : 'wp-plugin-';
+	const files = tree.tree
+		.filter((e) => e.type === 'blob' && /\.php$/i.test(e.path) && !/^(index|uninstall)\.php$/i.test(e.path))
+		.map((e) => e.path.replace(/\.php$/i, ''))
+		.slice(0, 5);
+	for (const base of files) {
+		out.add(/^wp-(plugin|theme)-/i.test(base) ? base : `${prefix}${base}`);
+	}
+	return out;
+}
+
+/**
+ * リポジトリごとの改名前の名前（former_slugs）を求める。
+ * 候補 = 前回 manifest の slug / former_slugs + manifest.json の履歴の slug + 各リポジトリの最も古い版のファイル名。
+ * 候補はすべて GitHub の改名転送で同じリポジトリ ID にたどり着くものだけを採用する。
+ * 問い合わせに失敗したときは前回の値を引き継ぐ。
+ */
+async function formerSlugsByRepo(wpRepos, allRepos, previous) {
+	const current = new Set(allRepos.map((r) => r.name.toLowerCase()));
+	const result = new Map(); // repo.name -> Set
+	const add = (name, old) => {
+		if (current.has(String(old).toLowerCase())) {
+			return;
+		}
+		if (!result.has(name)) {
+			result.set(name, new Set());
+		}
+		result.get(name).add(old);
+	};
+
+	// 前回の値を引き継ぐ（同じ slug の項目のみ）。
+	const prevFormer = new Map();
+	const shared = historicalSlugs();
+	if (previous && Array.isArray(previous.items)) {
+		for (const it of previous.items) {
+			if (!it || !it.slug) {
+				continue;
+			}
+			shared.add(it.slug);
+			if (Array.isArray(it.former_slugs)) {
+				prevFormer.set(it.slug, it.former_slugs);
+				it.former_slugs.forEach((f) => shared.add(f));
+			}
+		}
+	}
+	const sharedGone = [...shared].filter((n) => /^wp-/i.test(n) && !current.has(n.toLowerCase()));
+
+	for (const repo of wpRepos) {
+		(prevFormer.get(repo.name) || []).forEach((f) => add(repo.name, f));
+		try {
+			const own = await candidatesFromOldestTag(repo);
+			for (const cand of own) {
+				if (cand.toLowerCase() !== repo.name.toLowerCase() && !current.has(cand.toLowerCase())
+					&& await redirectsTo(cand, repo.id)) {
+					add(repo.name, cand);
+				}
+			}
+		} catch (e) {
+			console.error(`skip former names (tags) ${repo.name}: ${e.message}`);
+		}
+	}
+
+	// 履歴・前回 manifest から消えた名前は、転送先の ID でどのリポジトリの旧名かを決める。
+	const byId = new Map(wpRepos.map((r) => [r.id, r.name]));
+	for (const old of sharedGone) {
+		try {
+			const res = await fetch(`${API}/repos/${OWNER}/${encodeURIComponent(old)}`, { headers: headers() });
+			if (!res.ok) {
+				continue; // 削除・非公開化など。
+			}
+			const data = await res.json();
+			if (data && byId.has(data.id) && String(data.name).toLowerCase() !== old.toLowerCase()) {
+				add(byId.get(data.id), old);
+			}
+		} catch (e) {
+			console.error(`skip former names (history) ${old}: ${e.message}`);
+		}
+	}
+	return result;
+}
+
 async function main() {
+	const previous = readPrevious();
 	const repos = await listRepos();
 	const wp = repos.filter((r) => /^wp-/i.test(r.name) && !r.archived && !r.disabled);
+	const former = await formerSlugsByRepo(wp, repos, previous);
 	const items = [];
 
 	for (const repo of wp) {
@@ -352,7 +509,7 @@ async function main() {
 				continue; // バージョン判定不能なリポジトリは収録しない。
 			}
 			const type = /^wp-theme-/i.test(repo.name) ? 'theme' : 'plugin';
-			items.push({
+			const item = {
 				slug: repo.name,
 				repo: repo.name,
 				type,
@@ -364,7 +521,12 @@ async function main() {
 				versions: latest.versions || [],
 				html_url: repo.html_url,
 				download_url: latest.download_url,
-			});
+			};
+			// 改名前のリポジトリ名（旧名のフォルダで導入済みのサイトでも照合できるように）。
+			if (former.has(repo.name) && former.get(repo.name).size) {
+				item.former_slugs = [...former.get(repo.name)].sort();
+			}
+			items.push(item);
 		} catch (e) {
 			console.error(`skip ${repo.name}: ${e.message}`);
 		}
