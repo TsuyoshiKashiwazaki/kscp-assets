@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T10:41:38.255Z",
+  "generated_at": "2026-12-17T17:26:07.373Z",
   "owner": "TsuyoshiKashiwazaki",
   "items": [
     {
@@ -2057,7 +2057,7 @@
       "type": "plugin",
       "name": "Kashiwazaki Seo Universal Sitemap",
       "latest_version": "1.0.5",
-      "last_updated": "2026-09-13T07:29:27Z",
+      "last_updated": "2026-12-17T11:10:51Z",
       "changelog": "# Changelog\n\nAll notable changes to this project will be documented in this file.\n\nThe format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),\nand this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\n\n## [1.0.5] - 2026-09-13\n\n### Fixed\n- インデックスサイトマップの lastmod が、サイトのタイムゾーンの時刻に +00:00 を付けて出力され実際より未来の時刻になる問題を修正\n- Googleニュースサイトマップに公開から2日を過ぎた記事が含まれる問題を修正（Google仕様に合わせて2日以内の記事のみ掲載）\n- 静的生成モードで、公開中の投稿を下書き・非公開・ゴミ箱・完全削除にしてもサイトマップに残る問題を修正\n- 動的生成モードでも投稿保存時に静的ファイルを生成していた問題と、保存1回で再生成が複数回走る問題を修正（再生成はリクエストの最後に1回）\n- 動的生成モードで 50,000件（ニュースは1,000件）ごとの分割が行われず、全件を一度に読み込む問題を修正\n- 動的生成モードで名前が「-数字」で終わる投稿タイプのサイトマップが404になる問題を修正\n- Vimeo 動画に必須の video:thumbnail_loc が出力されない問題を修正（oEmbed でサムネイルを取得し、取得できない動画は出力しない）\n- パスワード保護された投稿の本文由来の画像・動画情報がサイトマップに出力される問題を修正\n- 分割ファイルの削除時に、名前が前方一致する別の投稿タイプのサイトマップを削除する問題を修正\n- サイトマップファイルの書き込み失敗時に投稿の保存がエラーになる問題、失敗が通知されない問題を修正（書き込みに失敗した場合は既存のファイルを残す）\n- news:language にサイトの言語タグ（en-US 等）をそのまま出力する問題を修正（ISO 639 形式に変換、中国語は zh-cn / zh-tw）\n\n### Changed\n- YouTube 動画のサムネイルを hqdefault.jpg に、player_loc を埋め込み用 URL に変更\n- 静的生成モードでは、ニュースサイトマップを WP-Cron により約1時間ごとに自動更新（プラグイン無効化時にイベントを解除）\n\n## [1.0.4] - 2025-12-05\n\n### Added\n- 動的/静的生成モードの選択機能\n- 動的モード：リクエスト時にDBから直接生成、ファイル不要\n- 動的モードへの切り替え時に静的ファイルを自動削除\n- 投稿0件時に不要なサイトマップファイルを自動削除\n\n### Changed\n- 管理画面で動的モード時の表示を最適化（⚡ 動的生成表示、再生成ボタン非表示）\n\n## [1.0.3] - 2025-11-13\n\n### Added\n- 自動分割機能：投稿タイプサイトマップ50,000件、ニュースサイトマップ1,000件で自動分割\n- GZIP圧縮機能：ファイルサイズを約90-98%削減、管理画面でON/OFF切替可能\n- タブ形式の管理画面：サイトマップ&設定、統計情報、使い方の3タブ\n- ニュースサイトマップセクションの折りたたみ機能（未使用時は自動折りたたみ）\n- HTMLヘッダー出力機能：`<link rel=\"sitemap\">`をON/OFF切替可能\n- プラグイン一覧に「設定」リンク\n- 詳細な使い方ガイドとトラブルシューティング情報\n- Google News特別枠表示（セパレーターと背景色で差別化）\n\n### Changed\n- 画像・動画情報をON/OFF切替可能に変更\n- Googleニュースサイトマップを投稿タイプ選択式に変更\n- UI/UX全般を大幅に改善\n- 管理画面の統計表示を別タブに分離\n- 使い方ガイドを詳細化\n\n### Fixed\n- GZIP ON/OFF切替時に古い形式のファイルを自動削除\n- 無効化された投稿タイプのファイル削除処理（.xml.gz対応）\n- インデックスサイトマップのファイル存在チェック（GZIP対応）\n- インデックスサイトマップのURL件数表示\n- 配列未定義アクセスによるエラーを修正\n- debug.log設定の重複を解消\n- ニュースサイトマップが空の場合のファイル削除処理\n\n[1.0.5]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-universal-sitemap/releases/tag/v1.0.5-dev\n[1.0.4]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-universal-sitemap/releases/tag/v1.0.4\n",
       "is_security": false,
       "versions": [
