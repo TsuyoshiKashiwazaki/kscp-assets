@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T23:54:50.507Z",
+  "generated_at": "2026-12-24T03:58:53.544Z",
   "owner": "TsuyoshiKashiwazaki",
   "items": [
     {
@@ -1099,11 +1099,18 @@
       "repo": "wp-plugin-kashiwazaki-seo-html-cleaner",
       "type": "plugin",
       "name": "Kashiwazaki Seo Html Cleaner",
-      "latest_version": "1.0.0",
-      "last_updated": "2026-10-13T08:14:16Z",
-      "changelog": "# Changelog\n\n## [1.0.0] - 2026-10-13\n\n### Added\n\n- 初回リリース。\n- 公開ページのHTMLから不要なHTMLコメントを除去する機能を追加。\n- 空行（空白のみの行の連続）を除去する機能を追加。\n- 条件付きコメント（`<!--[if ...]> ... <![endif]-->`）を保持。\n- `pre`・`textarea`・`script`・`style` 内の内容を保護。\n- 管理画面でコメント除去・空行除去の ON / OFF と除外URLの設定を追加。\n- プラグイン一覧に「設定」リンクを追加。\n\n[1.0.0]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-html-cleaner/releases/tag/v1.0.0\n",
+      "latest_version": "1.0.1",
+      "last_updated": "2026-12-24T03:47:20Z",
+      "changelog": "# Changelog\n\n## [1.0.1] - 2026-12-24\n\n### Added\n\n- 「残すコメント」の設定を追加。指定した言葉を含むコメントを残す。\n- 「変更しない部分」の設定を追加。指定したCSSクラスが付いた部分は、コメントも空行もそのまま残す。\n- 除外URLで、`/?p=12` や `/?s=*` のように「?」の付いたURLを指定できるように変更。\n- 除外URLを保存したときに、書き方を直した行・効かない行を知らせる通知を追加。\n- 設定画面とREADMEに、マニュアルへのリンクを追加。\n\n### Changed\n\n- 「テスト実行」で、保存していない設定も試せるように変更。実行すると結果の位置まで移動する。\n- 除外URLの説明を実際の動きに合わせて修正（末尾に「/」を付けると配下も対象、付けないとそのページだけ）。\n- サーバーへの指示として書かれたコメント（ESI・SSI）を残すように変更。\n- カスタマイザーのプレビューを対象外に変更。\n- WordPress 7.2 で動作を確認。\n- マニュアルを作り直し（5ページから19ページに拡充）。設定ごとの説明、使う前と使った後の画面写真、ソースの見かた、目的別の設定例、更新・削除の手順、よくある質問、用語集を追加。\n\n### Fixed\n\n- 日本語で書いた除外URLや、`%E6` のように大文字で書いた除外URLが効かない問題を修正。\n- 先頭の「/」が無い除外URLや、`https://example.com` のように末尾の「/」が無いURLが効かない問題を修正。\n- 除外URLに `https://example.com/?p=12` のように書くと、トップページが対象外になる問題を修正。\n- 除外URLに `/`（トップページだけ）と書くと、検索結果（`/?s=…`）なども対象外になる問題を修正。\n- 設定を変えて保存せずに「テスト実行」を押すと、変更が消える問題を修正。\n- ほかのプラグインが途中で出力を作り直したページで、クリーニングが行われない問題を修正。\n- ページの先頭の空行が残る問題を修正。\n- `white-space-collapse` などで改行を残す指定をした要素の空行が消える問題を修正。\n\n## [1.0.0] - 2026-10-13\n\n### Added\n\n- 初回リリース。\n- 公開ページのHTMLから不要なHTMLコメントを除去する機能を追加。\n- 空行（空白のみの行の連続）を除去する機能を追加。\n- 条件付きコメント（`<!--[if ...]> ... <![endif]-->`）を保持。\n- `pre`・`textarea`・`script`・`style` 内の内容を保護。\n- 管理画面でコメント除去・空行除去の ON / OFF と除外URLの設定を追加。\n- プラグイン一覧に「設定」リンクを追加。\n\n[1.0.1]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-html-cleaner/compare/v1.0.0...main\n[1.0.0]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-html-cleaner/releases/tag/v1.0.0\n",
       "is_security": false,
       "versions": [
+        {
+          "version": "1.0.1",
+          "types": [
+            "bug",
+            "update"
+          ]
+        },
         {
           "version": "1.0.0",
           "types": [
@@ -1112,7 +1119,7 @@
         }
       ],
       "html_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-html-cleaner",
-      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-html-cleaner/archive/refs/tags/v1.0.0-dev.zip"
+      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-html-cleaner/archive/refs/tags/v1.0.1-dev.zip"
     },
     {
       "slug": "wp-plugin-kashiwazaki-seo-image-viewer",
@@ -1627,11 +1634,18 @@
       "repo": "wp-plugin-kashiwazaki-seo-profilepage-maker",
       "type": "plugin",
       "name": "Kashiwazaki Seo Profilepage Maker",
-      "latest_version": "1.0.1",
-      "last_updated": "2026-11-13T01:43:12Z",
-      "changelog": "# Changelog\n\nこのプロジェクトのすべての重要な変更はこのファイルに記録されます。\n\n書式は [Keep a Changelog](https://keepachangelog.com/ja/1.0.0/) に準拠し、\nバージョニングは [セマンティック バージョニング](https://semver.org/lang/ja/) に従います。\n\n## [1.0.1] - 2026-11-13\n\n### Added\n- 「趣味・特技」に `[表示名](https://example.com/)` の形で書くと、その部分がリンクとして表示されるようにしました（リンク先は http / https のみ）。入力欄の下に書き方の説明を追加しました。\n\n### Changed\n- フロントの「現職・所属」「以前の経歴」の表で、「在任開始」「在任終了」の 2 列を「在任期間」の 1 列にまとめました（例: `2012-06-26 ～ 現在`、`2022-03-01 ～ 2026-05-31`）。現職で在任終了が空の行は「在任開始 ～ 現在」と表示します。構造化データの出力は変わりません。\n\n## [1.0.0] - 2026-06-02\n\n### Added\n- 初回リリース。\n- 専用プロフィール投稿タイプによる作成・管理機能。\n- JSON-LD 構造化データの自動出力（ProfilePage + Person を中核に、学術論文・記事・書籍・特許・取材・講演・受賞・資格、およびパンくず BreadcrumbList）。\n- URL プレフィックス（/profile/、/member/ 等、複数プレフィックス対応）のカスタマイズ。\n- 標準レイアウトと page7 風レイアウトの表示順プリセット切替。\n- ツール紹介などの汎用カスタムブロック。\n- プロフィール本文・特定セクションを埋め込むショートコード。\n- 添付画像の検証・投稿ごとの権限チェックなどのセキュリティ対策。\n\n[1.0.1]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-profilepage-maker/releases/tag/v1.0.1\n[1.0.0]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-profilepage-maker/releases/tag/v1.0.0\n",
+      "latest_version": "1.0.2",
+      "last_updated": "2026-12-24T03:57:07Z",
+      "changelog": "# Changelog\n\nこのプロジェクトのすべての重要な変更はこのファイルに記録されます。\n\n書式は [Keep a Changelog](https://keepachangelog.com/ja/1.0.0/) に準拠し、\nバージョニングは [セマンティック バージョニング](https://semver.org/lang/ja/) に従います。\n\n## [1.0.2] - 2026-12-24\n\n更新するときは、古い版を削除せずに、新しいファイルを上書きしてください。1.0.1 以前は、削除すると入力したプロフィールも消えます。\n\n### Added\n- 設定「テーマが出すページの題名と同じ名前は、重ねて出さない」を追加しました。新しく入れたサイトでは初期値がオン、1.0.1 以前から更新したサイトではオフです。\n- 設定「プラグインを削除するときに、プロフィールと設定も消す」を追加しました（初期値オフ）。\n\n### Changed\n- プラグインを削除しても、入力したプロフィールと設定が残るようにしました。\n- パンくずの構造化データ（BreadcrumbList）の初期値をオフにしました。ほかのプラグインやテーマがパンくずを出していると、同じページに 2 つ出てしまうためです。1.0.1 以前から更新したサイトは、それまでの設定のままです。\n- メインプロフィール画像が空のときは、アイキャッチ画像を顔写真として使います（ページと構造化データの両方）。テーマが同じ画像をすでに表示しているページでは、重ねて表示しません。\n- 入力してもページに出なかった項目を、表示するようにしました。\n  - 基本情報: 敬称・代名詞・性別（公開する場合）・ウェブサイト\n  - 以前の経歴の説明、本の概要、論文の PDF・要旨・更新日、特許の出願番号・説明、商標の出願日、取材・執筆・監修の更新日、講演の終了日・会場の住所\n  - お問い合わせフォームの URL（案内文に「フォーム」という言葉が無いときは、文の下にリンクを表示）\n- 「ウェブサイト URL」を、構造化データの `sameAs` に入れるようにしました。\n- 国籍の公開は、新しく作るプロフィールではオフから始まります。REST API で作ったプロフィールは、指定しなくても国籍が公開されていました。すでにあるプロフィールの表示は変わりません。\n- 管理画面の分かりにくい言葉を直し、編集画面の「次の改善ポイント」から該当するタブを開けるようにしました。\n- 状態の「保留中」を、WordPress のほかの画面と同じ「レビュー待ち」にそろえました。\n- 「使い方」の画面に、「レビュー待ち」の説明と「国籍を公開する」の説明を足し、「非公開」を見られる人の説明を正しくしました（管理者・編集者と、作った本人）。\n- 何も起きなかったショートコードの指定 `show_toc` をなくしました。書いたままでも、表示は変わりません。\n- マニュアル（docs/）を作り直しました。画面の写真と図を増やし、タブごと・画面ごとのページに分けました。\n\n### Fixed\n- URL スラッグを空けたまま日本語の名前で公開すると、サーバーによってはページが 404 になる問題。\n- 設定で URL プレフィックスを追加した直後に、そこへ移したプロフィールが 404 になる問題（パーマリンク設定の保存し直しは要りません）。\n- 公開中のプロフィールの URL スラッグを変えると、前の URL が 404 になる問題。新しい URL へ転送します（301）。1.0.1 以前に変えたスラッグも転送されます。\n- 「現職・所属組織」で在任終了の日が過ぎた組織が、構造化データの `worksFor`（今の勤め先）に入る問題。ページの表には、これまでどおり表示します。\n- パーマリンク設定が「基本」のサイトで、サーバーによっては開けない形の URL が案内される問題。\n- ショートコードの `layout` の指定が効かない問題。指定しないときは、設定の並び順で表示します。\n- 「非公開」にしたプロフィールを、見られるはずの管理者・編集者・作った本人が開いても 404 になる問題。\n- ショートコードの `id` を `#16` のように書くと、別の人（メインプロフィール）が出る問題。`#` が付いていても使えるようにし、番号として読めないときは何も出しません。\n- メインプロフィールに選んだ人を削除すると、`id` の無いショートコードで何も出なくなる問題。いちばん新しく公開した人を出します。\n- 「最新を自動選択」のとき、管理者が見たときだけ非公開の人が出たり、パスワード付きの人が最新だと何も出なかったりする問題。\n- 「趣味・特技」にスキルをまとめる設定のとき、`section=\"expertise\"` でスキルが出ない問題。\n- 並び順「動画・趣味を先に」で、自分で作ったカスタムブロックがページの一番下に出る問題。設定の説明どおり「趣味・特技」の次に、編集画面と同じ順で出します。\n- 論文・特許・取材・講演の表で、画像を選んでいない行に「0」と表示される問題。\n- 表の文字をどこでも折り返すテーマで、表の日付と商標の登録番号が途中で折れる問題（「2026-0」「1-30」と 2 行に分かれるなど）。\n- 設定を保存しても「設定を保存しました。」と出ない問題。\n- 登録できない URL プレフィックスを入れたとき、何も言わずに消える問題。登録できない理由を表示します。\n- 追加ボタンの「+」が 2 つ並んで表示される問題。\n- 編集画面と設定画面で、文字が枠からはみ出したり、ボタンの文字が途中で折り返したりする問題。\n\n## [1.0.1] - 2026-11-13\n\n### Added\n- 「趣味・特技」に `[表示名](https://example.com/)` の形で書くと、その部分がリンクとして表示されるようにしました（リンク先は http / https のみ）。入力欄の下に書き方の説明を追加しました。\n\n### Changed\n- フロントの「現職・所属」「以前の経歴」の表で、「在任開始」「在任終了」の 2 列を「在任期間」の 1 列にまとめました（例: `2012-06-26 ～ 現在`、`2022-03-01 ～ 2026-05-31`）。現職で在任終了が空の行は「在任開始 ～ 現在」と表示します。構造化データの出力は変わりません。\n\n## [1.0.0] - 2026-06-02\n\n### Added\n- 初回リリース。\n- 専用プロフィール投稿タイプによる作成・管理機能。\n- JSON-LD 構造化データの自動出力（ProfilePage + Person を中核に、学術論文・記事・書籍・特許・取材・講演・受賞・資格、およびパンくず BreadcrumbList）。\n- URL プレフィックス（/profile/、/member/ 等、複数プレフィックス対応）のカスタマイズ。\n- セクションの並び順の切替（2 種類）。\n- ツール紹介などの汎用カスタムブロック。\n- プロフィール本文・特定セクションを埋め込むショートコード。\n- 添付画像の検証・投稿ごとの権限チェックなどのセキュリティ対策。\n\n[1.0.2]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-profilepage-maker/releases/tag/v1.0.2\n[1.0.1]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-profilepage-maker/releases/tag/v1.0.1\n[1.0.0]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-profilepage-maker/releases/tag/v1.0.0\n",
       "is_security": false,
       "versions": [
+        {
+          "version": "1.0.2",
+          "types": [
+            "bug",
+            "update"
+          ]
+        },
         {
           "version": "1.0.1",
           "types": [
@@ -1646,7 +1660,7 @@
         }
       ],
       "html_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-profilepage-maker",
-      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-profilepage-maker/archive/refs/tags/v1.0.1-dev.zip"
+      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-profilepage-maker/archive/refs/tags/v1.0.2-dev.zip"
     },
     {
       "slug": "wp-plugin-kashiwazaki-seo-published-last-updated-dates",
