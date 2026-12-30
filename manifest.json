@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T13:44:57.148Z",
+  "generated_at": "2026-12-30T18:50:43.120Z",
   "owner": "TsuyoshiKashiwazaki",
   "items": [
     {
@@ -869,7 +869,7 @@
       "type": "plugin",
       "name": "Kashiwazaki Seo Control Panel",
       "latest_version": "1.0.4",
-      "last_updated": "2026-12-30T13:42:55Z",
+      "last_updated": "2026-12-30T13:46:12Z",
       "changelog": "# Changelog\n\n本プロジェクトの主な変更点を記録します。形式は [Keep a Changelog](https://keepachangelog.com/ja/1.0.0/) に準拠し、[セマンティック バージョニング](https://semver.org/lang/ja/) を採用します。\n\n## [1.0.4] - 2026-12-30\n\n### Added\n\n- 更新の種類に「追加」を新設。CHANGELOG.md の「Added」「追加」の見出しに書かれた新機能に、紫の「追加」の印を付ける。\n- ダッシュボードウィジェットの件数の内訳に「追加」を加えた。\n\n### Changed\n\n- 「機能」の印は、既存機能の変更・非推奨・削除などを表すようにした。これまで「機能」と表示していた新機能の追加は「追加」と表示する。\n\n## [1.0.3] - 2026-12-16\n\n### Fixed\n\n- リポジトリ名が変わったプラグイン/テーマを、改名前の名前のディレクトリで導入しているサイトで「未インストール」と表示していた問題を修正。マニフェストに載る改名前の名前（`former_slugs`）でも照合し、導入済みのバージョンと最新版を比べて更新をお知らせする。現在の名前のディレクトリが見つかる場合は、そちらを優先する。\n\n### Changed\n\n- 改名前の名前で照合した行には「改名前の名前（ディレクトリ名）で導入されています」と表示する。\n\n## [1.0.2] - 2026-07-02\n\n### Added\n\n- 利用マニュアル（`docs/`、スクリーンショット・図解付き全 6 ページ）を追加。\n\n### Changed\n\n- 更新一覧を「インストール済み」と「未インストール（導入は任意）」の 2 ブロックに分離。インストール済みには「有効化」列（有効 / 無効）を新設し、旧「状態」列は「更新のお知らせ」に改名。\n- 自己更新パッケージ URL の検証を強化。https + GitHub ホストに加え、作者アカウントの本プラグインリポジトリを指すことまで確認するようにした（多重防御）。\n- 設定のマニフェスト URL を https のみ許可（http を指定した場合は既定 URL にフォールバック）。\n- ニュース取得に失敗した場合のキャッシュ保持を短縮し、一時的な障害から早く復帰するようにした。\n\n### Fixed\n\n- GitHub のタグ ZIP を展開したバージョン付きディレクトリ名（例: `-1.0.0` / `-v1.0.0`）や API zipball 形式（`Owner-リポジトリ名-コミットID`）でインストールされたプラグイン/テーマが「未インストール」と誤判定される問題を修正。\n- 同じプラグインが複数ディレクトリに存在する場合（例: 正規名と旧 ZIP の展開残骸）に、どちらのバージョンで判定されるかが不定だった問題を修正。正規名のディレクトリを優先し、同格なら新しいバージョンを採用。\n- 手動再取得でマニフェスト取得に失敗した場合に「再取得しました」と表示していた問題を修正。失敗時は警告として案内する。\n- 「除外する slug」が大文字を含む入力で照合できず、除外が効かないことがある問題を修正。\n- ニュースの日付が解釈できない場合に 1970-01-01 と表示される問題を修正（非表示にする）。\n- 診断タブの再チェックボタン周りの不正な HTML 構造を修正。\n- 翻訳テンプレート（.pot）を現行の文字列に合わせて再生成。\n\n## [1.0.1] - 2026-07-01\n\n### Changed\n\n- 更新一覧を再設計（統計タイル・更新ありを上部に表示・バージョン遷移表示・状態を色分け表示）。\n- 更新の種類を「セキュリティ / バグ修正 / 機能」の 3 分類で判定し、複数該当時はすべて表示。導入済みバージョンから最新版までの各更新内容をもとに判定。\n- ダッシュボードウィジェットに「セキュリティ / バグ修正 / 機能」の件数を種類別に表示。\n- 管理画面ヘッダーとダッシュボードに、本プラグインの役割（GitHub 上の wp- プラグイン/テーマの更新情報をお届けする）を示す説明文を追加。\n- 作者ニュースの取得先を最適化し、最新ニュースを正しく取得（取得できない場合は RSS へフォールバック）。\n- 管理画面 CSS の読み込みにファイル更新時刻を付与し、更新時にキャッシュが確実に切り替わるよう改善。\n\n### Fixed\n\n- 監視対象が多い環境で更新ステータスの保存に失敗し、最新の判定結果が反映されないことがある問題を修正。\n\n## [1.0.0] - 2026-06-30\n\n### Added\n\n- 初版リリース。\n- 単一マニフェスト（全 `wp-` プラグイン/テーマの最新版をまとめた JSON）に基づく更新監視。アクセストークン不要・API レート制限の影響なし。\n- インストール済みバージョンと最新版の差分照合（インストール名と公開名の表記揺れを吸収）。\n- セキュリティ更新の強調表示。\n- メール通知（セキュリティ更新は優先即時）。\n- wp-cron による定期チェック。\n- タブ式コントロールパネル（更新一覧・ニュース・設定・診断）。\n- WordPress ダッシュボードへの控えめな更新サマリ表示。\n- 本プラグイン自身の自己更新。\n- 作者ニュース最新 6 件の表示。\n- マニフェスト取得結果の Transient キャッシュ（取得失敗時も直前の良好データを保持）。\n\n[1.0.4]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/releases/tag/v1.0.4\n[1.0.3]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/releases/tag/v1.0.3\n[1.0.2]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/releases/tag/v1.0.2\n[1.0.1]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/releases/tag/v1.0.1\n[1.0.0]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/releases/tag/v1.0.0\n",
       "is_security": false,
       "versions": [
@@ -2368,11 +2368,25 @@
       "repo": "wp-plugin-kashiwazaki-seo-preprint-landing-page-generator",
       "type": "plugin",
       "name": "Kashiwazaki Seo Preprint Landing Page Generator",
-      "latest_version": "1.0.1",
-      "last_updated": "2026-03-31T12:11:30Z",
-      "changelog": "# 変更履歴\n\nこのプロジェクトのすべての重要な変更はこのファイルに記録されます。\n\nフォーマットは [Keep a Changelog](https://keepachangelog.com/ja/1.0.0/) に基づいており、このプロジェクトは[セマンティックバージョニング](https://semver.org/lang/ja/)に準拠しています。\n\n## [1.0.1] - 2026-02-05\n\n### 変更\n- プラグイン名を「Kashiwazaki SEO Preprint Landing Page Generator」に統一\n- 内部的なコード整理とコメントの最適化\n\n### 修正\n- 投稿URLが `/paper/{ID}/` 形式で正しく返されるよう `post_type_link` フィルターを追加\n\n## [1.0.0] - 2025-11-01\n\n### 追加\n\n#### コア機能\n- 学術論文プレプリント用の完全動的ランディングページ生成システム\n  - WordPress リライトルールによる完全動的処理（物理ファイル生成なし）\n  - `/paper/{ID}/` 形式の美しいURL構造\n  - 一覧ページ `/paper/` の自動生成\n  - XMLサイトマップ `/paper/paper-sitemap.xml` の自動生成\n\n#### Google Scholar 完全対応\n- citation メタタグ 全17種類の自動生成\n  - 必須: citation_title, citation_author, citation_publication_date, citation_pdf_url\n  - 推奨: citation_author_institution, citation_publisher, citation_language, citation_keywords, citation_abstract_html_url, citation_fulltext_html_url, citation_year, citation_doi, citation_reference 等\n- DOI (Digital Object Identifier) 対応\n- 参考文献の個別メタタグ出力\n- Google Scholarクローラー（Googlebot-Scholar）の推奨事項への完全準拠\n\n#### 引用フォーマットエクスポート（12種類）\n- **文献管理ツール用**:\n  - BibTeX (.bib) - LaTeX, Overleaf対応\n  - RIS (.ris) - EndNote, Mendeley, Zotero対応\n  - ReDIF (.redif) - RePEc (経済学論文) 対応\n  - JSON (.json) - カスタムツール対応\n- **スタイルガイド用**:\n  - APA Style (.txt) - 心理学・教育学・社会科学\n  - MLA Style (.txt) - 人文科学・文学\n  - Chicago Style (.txt) - 歴史学・人文科学\n  - IEEE Style (.txt) - 工学・情報科学\n- **Webコピペ用**:\n  - HTML (.html) - 基本引用\n  - HTML + Abstract (.html) - 抄録付き引用\n  - Plain Text (.txt) - プレーンテキスト引用\n  - Plain Text + Abstract (.txt) - 抄録付きプレーンテキスト引用\n- data: URI スキームによるブラウザ内動的生成（サーバー負荷なし）\n- 管理画面での個別ON/OFF設定\n\n#### PDFビューア機能\n- Mozilla PDF.js 統合（デフォルトビューア）\n- 複数ビューアー自動フォールバック機能\n  - Mozilla PDF.js → Google Docs Viewer → Microsoft Office Viewer → Direct Embed\n- 自動リトライ機能（最大3回）\n- Content-Disposition: attachment ヘッダー対策\n- PDFリロードボタン（キャッシュバスター付き）\n- ローディングスピナー表示（大小2種類）\n- エラーハンドリングとフォールバック表示\n\n#### WordPress テーマ統合\n- get_header() / get_footer() によるテーマヘッダー/フッター自動継承\n- テーマのCSS/JavaScriptを自動読み込み\n- カスタムCSS変数システム（6色カスタマイズ可能）\n- FastCGIバッファ最適化（大規模テーマ対応）\n\n#### パンくずリスト対応\n- 3階層パンくずナビゲーション（トップ > 一覧 > 個別）\n- Kashiwazaki SEO Perfect Breadcrumbs プラグイン連携\n- Schema.org BreadcrumbList JSON-LD 自動生成\n- カスタム投稿タイプアーカイブの自動検出\n\n#### UI/UX\n- レスポンシブ2カラム著者情報レイアウト\n  - デスクトップ: 2カラムグリッド\n  - モバイル（768px以下）: 1カラム自動切替\n- インタラクティブツールチップ（7項目）\n  - Type, DOI, Affiliation, Published, Modified, Publisher, License, Version\n  - CSS `::after` 擬似要素で実装\n  - カラーテーマ対応\n- カラーテーマカスタマイズ\n  - デフォルト/ダーク/カスタムテーマ\n  - 6色のカラーピッカー\n  - CSS変数による一括変更\n\n#### 構造化データ\n- Schema.org JSON-LD（ScholarlyArticle他5種類対応）\n  - ScholarlyArticle (学術論文)\n  - TechArticle (技術記事)\n  - Report (レポート)\n  - Article (一般記事)\n  - WebPage (Webページ)\n- 25個以上のプロパティを含む完全な構造化データ\n- Dublin Core メタタグ 全15種類\n- Open Graph Protocol メタタグ\n- Twitter Card メタタグ\n\n#### カスタム投稿タイプ\n- 投稿タイプ名: `preprint_page`\n- 29個のカスタムフィールド（必須6個、オプション23個）\n- メディアライブラリPDFアップロード統合\n- 管理画面カラム表示カスタマイズ\n- 投稿一覧に「プレプリントページURL」列を追加\n\n#### URL処理\n- レガシーURL対応: `/paper/123.html` → `/paper/123/` (301リダイレクト)\n- PDFリダイレクト: `/paper/123.pdf` → 実際のPDFファイル (301リダイレクト)\n- クエリ形式URL自動リダイレクト: `?post_type=preprint_page&p=123` → `/paper/123/`\n- リライトルール優先度最適化（-99999で最優先処理）\n\n#### 管理画面\n- 基本設定ページ\n  - 一般設定（ページタイトル、著者情報表示、サイトマップ生成）\n  - Citation Export 設定（12種類の個別ON/OFF）\n  - デザインテーマ設定（カラーピッカー）\n- メタボックスUI（29フィールド）\n- PDFメディアライブラリ選択UI（JavaScript）\n- 投稿更新メッセージカスタマイズ\n\n\n### セキュリティ\n\n#### 入力検証\n- 全入力フィールドにサニタイゼーション実装\n  - `sanitize_text_field()` - テキストフィールド\n  - `sanitize_email()` - メールアドレス\n  - `esc_url_raw()` - URL\n  - `wp_kses_post()` - HTML（抄録等）\n  - `absint()` - 整数値\n\n#### 出力エスケープ\n- 全出力にエスケープ処理実装\n  - `esc_html()` - HTMLテキスト\n  - `esc_attr()` - HTML属性\n  - `esc_url()` - URL\n  - `esc_js()` - JavaScript文字列\n\n#### 認証・認可\n- Nonce検証（管理画面フォーム）\n  - `wp_verify_nonce()` による CSRF 対策\n- 権限チェック\n  - `current_user_can('manage_options')` による権限確認\n- 直接アクセス防止\n  - `if (!defined('ABSPATH')) exit;` による直接実行防止\n\n#### その他\n- SQLインジェクション対策（WordPress API のみ使用、生SQLクエリなし）\n- XSS対策（全出力をエスケープ）\n- スパムボット対策（`antispambot()` でメール難読化）\n- ファイルアップロード検証\n\n[1.0.1]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-k",
-      "is_security": false,
+      "latest_version": "1.0.2",
+      "last_updated": "2026-12-30T15:46:55Z",
+      "changelog": "# 変更履歴\n\nこのプロジェクトのすべての重要な変更はこのファイルに記録されます。\n\nフォーマットは [Keep a Changelog](https://keepachangelog.com/ja/1.0.0/) に基づいており、このプロジェクトは[セマンティックバージョニング](https://semver.org/lang/ja/)に準拠しています。\n\n## [1.0.2] - 2026-12-31\n\n### Security\n- 下書き・非公開・パスワード付きの論文の内容が、URL を知っている人に見えることがあった問題\n- 必須の項目が足りず、まだ公開されていない論文の題名と要旨が、サイトの検索とフィードに出る問題\n- 公開の権限が無い利用者（寄稿者）が下書きを保存すると、そのまま公開される問題\n- 「著者情報の表示」を切っても、著者の連絡先が構造化データに残る問題\n\n### Added\n- 公開する前の論文を、編集できる人だけがページの形で確かめられる表示\n- 足りない項目の名前を、編集画面と論文の一覧に表示\n- WordPress 標準のサイトマップに、論文のページを追加\n- PDF が表示されないときに、表示の方法を切り替える「別の方法で表示」のボタン\n- 引用の形式に「RePEc のシリーズ」の設定を追加。ReDIF のファイルに、正しい形の番号（Handle）が付く。入れるまで、論文のページに ReDIF は出ない\n\n### Changed\n- 「下書き保存」を押したときは、下書きのまま保存（前は、必須の項目がそろっていると自動で公開していた）\n- 論文のページで、要旨を PDF の上に移動\n- 論文の入力欄を日本語にし、「必須の項目」「論文の種類と版」「著者の情報」「SNS と構造化データ」に分けた\n- 基本設定を 4 つのタブに分け、「公開ページの確認」を追加\n- プラグインの一覧に「設定」のリンクを追加\n- 必要な WordPress を 5.5 以上に変更\n- マニュアルを、項目ごとのページに分けて作り直し。すべての入力欄・設定・知らせの文を、写真つきで説明\n\n### Fixed\n- 公開していない論文と、存在しない論文の URL が、「見つかりません」（404）にならない問題\n- 要旨などの「<」や「&」、改行が、保存や表示で変わる問題\n- BibTeX・RIS・ReDIF・JSON などの引用のファイルで、記号や日付の書き方が形式に合わない問題\n- Google Scholar 向けの日付の書き方と、PDF の URL\n- ブラウザやサーバーの設定によって、PDF が表示されないままになる問題\n- ブロックテーマで、ヘッダーとフッターが正しく出ない問題\n- URL の欄を打ち間違えると、前に入れた値（PDF など）が消える問題\n- スマートフォンで、公開ページの一部がはみ出す問題\n\n## [1.0.1] - 2026-02-05\n\n### 変更\n- プラグイン名を「Kashiwazaki SEO Preprint Landing Page Generator」に統一\n- 内部的なコード整理とコメントの最適化\n\n### 修正\n- 投稿URLが `/paper/{ID}/` 形式で正しく返されるよう `post_type_link` フィルターを追加\n\n## [1.0.0] - 2025-11-01\n\n### 追加\n- 論文のページ（`/paper/{ID}/`）、論文の一覧（`/paper/`）、サイトマップ（`/paper/paper-sitemap.xml`）\n- Google Scholar の citation タグ、Dublin Core、構造化データ（JSON-LD）、OGP\n- 引用のファイル 12 種類（BibTeX、RIS、ReDIF、JSON、APA、MLA、Chicago、IEEE、HTML、Plain Text と、要旨つきの 2 種類）\n- 論文のページの中での PDF の表示\n- 論文の情報の入力欄と、メディアからの PDF の選択\n- 基本設定（一覧ページの題名、著者情報の表示、サイトマップ、引用の形式、5 種類の色のテーマ）\n- 古い形の URL（`/paper/{ID}.html`）から、論文のページへの移動\n- Kashiwazaki SEO Perfect Breadcrumbs のパンくずリストの表示\n\n[1.0.2]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-preprint-landing-page-generator/releases/tag/v1.0.2-dev\n[1.0.1]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-preprint-landing-page-generator/releases/tag/v1.0.1\n[1.0.0]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-preprint-landing-page-generator/releases/tag/v1.0.0\n",
+      "is_security": true,
       "versions": [
+        {
+          "version": "1.0.2",
+          "types": [
+            "security",
+            "bug",
+            "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added",
+            "update"
+          ]
+        },
         {
           "version": "1.0.1",
           "types": [
@@ -2387,17 +2401,15 @@
         {
           "version": "1.0.0",
           "types": [
-            "security",
             "update"
           ],
           "kinds": [
-            "security",
             "added"
           ]
         }
       ],
       "html_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-preprint-landing-page-generator",
-      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-preprint-landing-page-generator/archive/refs/tags/v1.0.1-dev.zip"
+      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-preprint-landing-page-generator/archive/refs/tags/v1.0.2-dev.zip"
     },
     {
       "slug": "wp-plugin-kashiwazaki-seo-profilepage-maker",
