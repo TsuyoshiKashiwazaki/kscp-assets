@@ -111,13 +111,14 @@ function isBugfix(text) {
 }
 
 /**
- * 1 バージョンの変更ブロックを 3 タイプ（security / bug / update）に分類。
+ * 1 バージョンの変更ブロックを 4 種類（security / bug / added / update）に分類。
+ * added は「### Added」「### 追加」の見出し、update はそれ以外の変更（Changed など）。
  * 1 リリースが複数タイプを含むことがある（例: セキュリティ + バグ + 機能追加）ので
  * 該当するものをすべて返す。Keep a Changelog の ### 見出しを最優先し、
  * 見出しが無い場合のみ本文キーワードで補完する。
  */
 function classifyBlock(block) {
-	const order = ['security', 'bug', 'update'];
+	const order = ['security', 'bug', 'added', 'update'];
 	const types = new Set();
 
 	// ### 見出しごとに (ラベル, 本文) へ分割。
@@ -155,6 +156,12 @@ function classifyBlock(block) {
 				if (isSecurity(s.body)) {
 					types.add('security');
 				}
+			} else if (/added|追加/.test(s.label)) {
+				types.add('added');
+				// 「変更・追加」のように 1 つの見出しで両方を兼ねるもの。
+				if (/chang|変更/.test(s.label)) {
+					types.add('update');
+				}
 			} else {
 				types.add('update');
 			}
@@ -175,8 +182,19 @@ function classifyBlock(block) {
 }
 
 /**
+ * 4 種類の分類を、ControlPanel 1.0.3 以前が読む 3 種類（security / bug / update）に直す。
+ * 1.0.3 以前は知らない種類を捨てるため、added は update として渡す。
+ */
+function legacyTypes(kinds) {
+	const mapped = new Set(kinds.map((k) => ('added' === k ? 'update' : k)));
+	return ['security', 'bug', 'update'].filter((k) => mapped.has(k));
+}
+
+/**
  * CHANGELOG.md（Keep a Changelog）または readme.txt（== Changelog ==）を
- * バージョン単位に分解し、各バージョンのタイプ配列を付ける。新しい順。
+ * バージョン単位に分解し、各バージョンの種類を付ける。新しい順。
+ * - types: security / bug / update（ControlPanel 1.0.3 以前が読む）
+ * - kinds: security / bug / added / update（ControlPanel 1.0.4 以降が読む）
  */
 function parseChangelog(text) {
 	if (!text) {
@@ -187,7 +205,9 @@ function parseChangelog(text) {
 	let cur = null;
 	const flush = () => {
 		if (cur) {
-			cur.types = classifyBlock(cur.body);
+			const kinds = classifyBlock(cur.body);
+			cur.types = legacyTypes(kinds);
+			cur.kinds = kinds;
 			delete cur.body;
 			versions.push(cur);
 		}
