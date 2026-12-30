@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T11:26:10.130Z",
+  "generated_at": "2026-12-30T13:44:57.148Z",
   "owner": "TsuyoshiKashiwazaki",
   "items": [
     {
@@ -18,6 +18,11 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
@@ -25,11 +30,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.1",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -37,12 +51,18 @@
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "update"
           ]
         },
         {
           "version": "0.1.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -64,11 +84,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.1",
           "types": [
+            "security",
+            "bug"
+          ],
+          "kinds": [
             "security",
             "bug"
           ]
@@ -77,6 +106,11 @@
           "version": "1.0.0",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         }
@@ -99,12 +133,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -125,6 +166,10 @@
           "version": "1.0.4",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
@@ -132,11 +177,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.2",
           "types": [
+            "security",
+            "bug"
+          ],
+          "kinds": [
             "security",
             "bug"
           ]
@@ -147,12 +201,21 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -173,6 +236,9 @@
           "version": "1.0.9",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
@@ -180,11 +246,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.7",
           "types": [
+            "bug"
+          ],
+          "kinds": [
             "bug"
           ]
         },
@@ -193,6 +267,11 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
@@ -200,11 +279,21 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.4",
           "types": [
+            "security",
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "security",
             "bug",
             "update"
@@ -216,6 +305,12 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
@@ -223,11 +318,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added"
           ]
         },
         {
           "version": "1.0.1",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         }
@@ -250,18 +353,29 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.1",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -284,11 +398,21 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.4",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -296,11 +420,18 @@
           "version": "1.0.3",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
           "version": "1.0.2",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -309,12 +440,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -335,11 +473,19 @@
           "version": "1.0.3",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.2",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -347,12 +493,19 @@
           "version": "1.0.1",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -374,11 +527,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.3",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -387,17 +549,29 @@
           "version": "1.0.2",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.1",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         }
@@ -419,11 +593,17 @@
           "version": "1.0.8",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
           "version": "1.0.7",
           "types": [
+            "security"
+          ],
+          "kinds": [
             "security"
           ]
         },
@@ -433,17 +613,28 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.5",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
           "version": "1.0.4",
           "types": [
+            "bug"
+          ],
+          "kinds": [
             "bug"
           ]
         },
@@ -452,12 +643,22 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.2",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         },
@@ -466,11 +667,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         }
@@ -492,6 +701,9 @@
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -512,6 +724,9 @@
           "version": "1.0.2",
           "types": [
             "bug"
+          ],
+          "kinds": [
+            "bug"
           ]
         },
         {
@@ -519,12 +734,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -546,12 +769,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -573,6 +803,11 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
@@ -580,6 +815,12 @@
           "types": [
             "security",
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added",
             "update"
           ]
         },
@@ -589,6 +830,12 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
@@ -596,12 +843,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -613,14 +868,28 @@
       "repo": "wp-plugin-kashiwazaki-seo-control-panel",
       "type": "plugin",
       "name": "Kashiwazaki Seo Control Panel",
-      "latest_version": "1.0.3",
-      "last_updated": "2026-12-18T14:43:40Z",
-      "changelog": "# Changelog\n\n本プロジェクトの主な変更点を記録します。形式は [Keep a Changelog](https://keepachangelog.com/ja/1.0.0/) に準拠し、[セマンティック バージョニング](https://semver.org/lang/ja/) を採用します。\n\n## [1.0.3] - 2026-12-16\n\n### Fixed\n\n- リポジトリ名が変わったプラグイン/テーマを、改名前の名前のディレクトリで導入しているサイトで「未インストール」と表示していた問題を修正。マニフェストに載る改名前の名前（`former_slugs`）でも照合し、導入済みのバージョンと最新版を比べて更新をお知らせする。現在の名前のディレクトリが見つかる場合は、そちらを優先する。\n\n### Changed\n\n- 改名前の名前で照合した行には「改名前の名前（ディレクトリ名）で導入されています」と表示する。\n\n## [1.0.2] - 2026-07-02\n\n### Added\n\n- 利用マニュアル（`docs/`、スクリーンショット・図解付き全 6 ページ）を追加。\n\n### Changed\n\n- 更新一覧を「インストール済み」と「未インストール（導入は任意）」の 2 ブロックに分離。インストール済みには「有効化」列（有効 / 無効）を新設し、旧「状態」列は「更新のお知らせ」に改名。\n- 自己更新パッケージ URL の検証を強化。https + GitHub ホストに加え、作者アカウントの本プラグインリポジトリを指すことまで確認するようにした（多重防御）。\n- 設定のマニフェスト URL を https のみ許可（http を指定した場合は既定 URL にフォールバック）。\n- ニュース取得に失敗した場合のキャッシュ保持を短縮し、一時的な障害から早く復帰するようにした。\n\n### Fixed\n\n- GitHub のタグ ZIP を展開したバージョン付きディレクトリ名（例: `-1.0.0` / `-v1.0.0`）や API zipball 形式（`Owner-リポジトリ名-コミットID`）でインストールされたプラグイン/テーマが「未インストール」と誤判定される問題を修正。\n- 同じプラグインが複数ディレクトリに存在する場合（例: 正規名と旧 ZIP の展開残骸）に、どちらのバージョンで判定されるかが不定だった問題を修正。正規名のディレクトリを優先し、同格なら新しいバージョンを採用。\n- 手動再取得でマニフェスト取得に失敗した場合に「再取得しました」と表示していた問題を修正。失敗時は警告として案内する。\n- 「除外する slug」が大文字を含む入力で照合できず、除外が効かないことがある問題を修正。\n- ニュースの日付が解釈できない場合に 1970-01-01 と表示される問題を修正（非表示にする）。\n- 診断タブの再チェックボタン周りの不正な HTML 構造を修正。\n- 翻訳テンプレート（.pot）を現行の文字列に合わせて再生成。\n\n## [1.0.1] - 2026-07-01\n\n### Changed\n\n- 更新一覧を再設計（統計タイル・更新ありを上部に表示・バージョン遷移表示・状態を色分け表示）。\n- 更新の種類を「セキュリティ / バグ修正 / 機能」の 3 分類で判定し、複数該当時はすべて表示。導入済みバージョンから最新版までの各更新内容をもとに判定。\n- ダッシュボードウィジェットに「セキュリティ / バグ修正 / 機能」の件数を種類別に表示。\n- 管理画面ヘッダーとダッシュボードに、本プラグインの役割（GitHub 上の wp- プラグイン/テーマの更新情報をお届けする）を示す説明文を追加。\n- 作者ニュースの取得先を最適化し、最新ニュースを正しく取得（取得できない場合は RSS へフォールバック）。\n- 管理画面 CSS の読み込みにファイル更新時刻を付与し、更新時にキャッシュが確実に切り替わるよう改善。\n\n### Fixed\n\n- 監視対象が多い環境で更新ステータスの保存に失敗し、最新の判定結果が反映されないことがある問題を修正。\n\n## [1.0.0] - 2026-06-30\n\n### Added\n\n- 初版リリース。\n- 単一マニフェスト（全 `wp-` プラグイン/テーマの最新版をまとめた JSON）に基づく更新監視。アクセストークン不要・API レート制限の影響なし。\n- インストール済みバージョンと最新版の差分照合（インストール名と公開名の表記揺れを吸収）。\n- セキュリティ更新の強調表示。\n- メール通知（セキュリティ更新は優先即時）。\n- wp-cron による定期チェック。\n- タブ式コントロールパネル（更新一覧・ニュース・設定・診断）。\n- WordPress ダッシュボードへの控えめな更新サマリ表示。\n- 本プラグイン自身の自己更新。\n- 作者ニュース最新 6 件の表示。\n- マニフェスト取得結果の Transient キャッシュ（取得失敗時も直前の良好データを保持）。\n\n[1.0.3]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/releases/tag/v1.0.3\n[1.0.2]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/releases/tag/v1.0.2\n[1.0.1]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/releases/tag/v1.0.1\n[1.0.0]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/releases/tag/v1.0.0\n",
+      "latest_version": "1.0.4",
+      "last_updated": "2026-12-30T13:42:55Z",
+      "changelog": "# Changelog\n\n本プロジェクトの主な変更点を記録します。形式は [Keep a Changelog](https://keepachangelog.com/ja/1.0.0/) に準拠し、[セマンティック バージョニング](https://semver.org/lang/ja/) を採用します。\n\n## [1.0.4] - 2026-12-30\n\n### Added\n\n- 更新の種類に「追加」を新設。CHANGELOG.md の「Added」「追加」の見出しに書かれた新機能に、紫の「追加」の印を付ける。\n- ダッシュボードウィジェットの件数の内訳に「追加」を加えた。\n\n### Changed\n\n- 「機能」の印は、既存機能の変更・非推奨・削除などを表すようにした。これまで「機能」と表示していた新機能の追加は「追加」と表示する。\n\n## [1.0.3] - 2026-12-16\n\n### Fixed\n\n- リポジトリ名が変わったプラグイン/テーマを、改名前の名前のディレクトリで導入しているサイトで「未インストール」と表示していた問題を修正。マニフェストに載る改名前の名前（`former_slugs`）でも照合し、導入済みのバージョンと最新版を比べて更新をお知らせする。現在の名前のディレクトリが見つかる場合は、そちらを優先する。\n\n### Changed\n\n- 改名前の名前で照合した行には「改名前の名前（ディレクトリ名）で導入されています」と表示する。\n\n## [1.0.2] - 2026-07-02\n\n### Added\n\n- 利用マニュアル（`docs/`、スクリーンショット・図解付き全 6 ページ）を追加。\n\n### Changed\n\n- 更新一覧を「インストール済み」と「未インストール（導入は任意）」の 2 ブロックに分離。インストール済みには「有効化」列（有効 / 無効）を新設し、旧「状態」列は「更新のお知らせ」に改名。\n- 自己更新パッケージ URL の検証を強化。https + GitHub ホストに加え、作者アカウントの本プラグインリポジトリを指すことまで確認するようにした（多重防御）。\n- 設定のマニフェスト URL を https のみ許可（http を指定した場合は既定 URL にフォールバック）。\n- ニュース取得に失敗した場合のキャッシュ保持を短縮し、一時的な障害から早く復帰するようにした。\n\n### Fixed\n\n- GitHub のタグ ZIP を展開したバージョン付きディレクトリ名（例: `-1.0.0` / `-v1.0.0`）や API zipball 形式（`Owner-リポジトリ名-コミットID`）でインストールされたプラグイン/テーマが「未インストール」と誤判定される問題を修正。\n- 同じプラグインが複数ディレクトリに存在する場合（例: 正規名と旧 ZIP の展開残骸）に、どちらのバージョンで判定されるかが不定だった問題を修正。正規名のディレクトリを優先し、同格なら新しいバージョンを採用。\n- 手動再取得でマニフェスト取得に失敗した場合に「再取得しました」と表示していた問題を修正。失敗時は警告として案内する。\n- 「除外する slug」が大文字を含む入力で照合できず、除外が効かないことがある問題を修正。\n- ニュースの日付が解釈できない場合に 1970-01-01 と表示される問題を修正（非表示にする）。\n- 診断タブの再チェックボタン周りの不正な HTML 構造を修正。\n- 翻訳テンプレート（.pot）を現行の文字列に合わせて再生成。\n\n## [1.0.1] - 2026-07-01\n\n### Changed\n\n- 更新一覧を再設計（統計タイル・更新ありを上部に表示・バージョン遷移表示・状態を色分け表示）。\n- 更新の種類を「セキュリティ / バグ修正 / 機能」の 3 分類で判定し、複数該当時はすべて表示。導入済みバージョンから最新版までの各更新内容をもとに判定。\n- ダッシュボードウィジェットに「セキュリティ / バグ修正 / 機能」の件数を種類別に表示。\n- 管理画面ヘッダーとダッシュボードに、本プラグインの役割（GitHub 上の wp- プラグイン/テーマの更新情報をお届けする）を示す説明文を追加。\n- 作者ニュースの取得先を最適化し、最新ニュースを正しく取得（取得できない場合は RSS へフォールバック）。\n- 管理画面 CSS の読み込みにファイル更新時刻を付与し、更新時にキャッシュが確実に切り替わるよう改善。\n\n### Fixed\n\n- 監視対象が多い環境で更新ステータスの保存に失敗し、最新の判定結果が反映されないことがある問題を修正。\n\n## [1.0.0] - 2026-06-30\n\n### Added\n\n- 初版リリース。\n- 単一マニフェスト（全 `wp-` プラグイン/テーマの最新版をまとめた JSON）に基づく更新監視。アクセストークン不要・API レート制限の影響なし。\n- インストール済みバージョンと最新版の差分照合（インストール名と公開名の表記揺れを吸収）。\n- セキュリティ更新の強調表示。\n- メール通知（セキュリティ更新は優先即時）。\n- wp-cron による定期チェック。\n- タブ式コントロールパネル（更新一覧・ニュース・設定・診断）。\n- WordPress ダッシュボードへの控えめな更新サマリ表示。\n- 本プラグイン自身の自己更新。\n- 作者ニュース最新 6 件の表示。\n- マニフェスト取得結果の Transient キャッシュ（取得失敗時も直前の良好データを保持）。\n\n[1.0.4]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/releases/tag/v1.0.4\n[1.0.3]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/releases/tag/v1.0.3\n[1.0.2]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/releases/tag/v1.0.2\n[1.0.1]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/releases/tag/v1.0.1\n[1.0.0]: https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/releases/tag/v1.0.0\n",
       "is_security": false,
       "versions": [
         {
+          "version": "1.0.4",
+          "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
+          ]
+        },
+        {
           "version": "1.0.3",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -630,11 +899,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.1",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -643,11 +921,14 @@
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
       "html_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel",
-      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/archive/refs/tags/v1.0.3-dev.zip"
+      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-control-panel/archive/refs/tags/v1.0.4-dev.zip"
     },
     {
       "slug": "wp-plugin-kashiwazaki-seo-custom-404",
@@ -663,11 +944,18 @@
           "version": "1.0.2",
           "types": [
             "bug"
+          ],
+          "kinds": [
+            "bug"
           ]
         },
         {
           "version": "1.0.1",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -675,6 +963,9 @@
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -696,11 +987,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.35",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -709,17 +1008,28 @@
           "version": "1.0.34",
           "types": [
             "bug"
+          ],
+          "kinds": [
+            "bug"
           ]
         },
         {
           "version": "1.0.33",
           "types": [
             "bug"
+          ],
+          "kinds": [
+            "bug"
           ]
         },
         {
           "version": "1.0.32",
           "types": [
+            "security",
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "security",
             "bug",
             "update"
@@ -731,11 +1041,21 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.30",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -744,11 +1064,17 @@
           "version": "1.0.29",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "update"
           ]
         },
         {
           "version": "1.0.28",
           "types": [
+            "update"
+          ],
+          "kinds": [
             "update"
           ]
         },
@@ -757,11 +1083,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.26",
           "types": [
+            "security",
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "security",
             "bug",
             "update"
@@ -773,11 +1108,22 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.24",
           "types": [
+            "security",
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "security",
             "bug",
             "update"
@@ -787,6 +1133,9 @@
           "version": "1.0.23",
           "types": [
             "bug"
+          ],
+          "kinds": [
+            "bug"
           ]
         },
         {
@@ -795,6 +1144,11 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added"
           ]
         },
         {
@@ -802,12 +1156,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added"
           ]
         },
         {
           "version": "1.0.20",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
@@ -815,17 +1176,28 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added"
           ]
         },
         {
           "version": "1.0.18",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
           "version": "1.0.17",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -834,11 +1206,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.15",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -848,6 +1229,10 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added"
           ]
         },
         {
@@ -855,11 +1240,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.12",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -868,11 +1262,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.10",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -881,11 +1283,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.8",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -895,12 +1306,22 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.6",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         },
@@ -909,11 +1330,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.4",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -922,11 +1352,18 @@
           "version": "1.0.3",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.2",
           "types": [
+            "update"
+          ],
+          "kinds": [
             "update"
           ]
         },
@@ -935,12 +1372,21 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         }
@@ -963,11 +1409,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         }
@@ -989,11 +1444,17 @@
           "version": "1.0.2",
           "types": [
             "bug"
+          ],
+          "kinds": [
+            "bug"
           ]
         },
         {
           "version": "1.0.1",
           "types": [
+            "bug"
+          ],
+          "kinds": [
             "bug"
           ]
         },
@@ -1001,6 +1462,9 @@
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -1023,6 +1487,12 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
@@ -1030,6 +1500,12 @@
           "types": [
             "security",
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added",
             "update"
           ]
         }
@@ -1051,11 +1527,18 @@
           "version": "1.0.3",
           "types": [
             "bug"
+          ],
+          "kinds": [
+            "bug"
           ]
         },
         {
           "version": "1.0.2",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -1064,12 +1547,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -1091,12 +1582,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -1117,6 +1615,9 @@
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -1138,12 +1639,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -1166,11 +1675,19 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.3",
           "types": [
+            "bug"
+          ],
+          "kinds": [
             "bug"
           ]
         },
@@ -1178,18 +1695,27 @@
           "version": "1.0.2",
           "types": [
             "bug"
+          ],
+          "kinds": [
+            "bug"
           ]
         },
         {
           "version": "1.0.1",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -1211,11 +1737,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.12",
           "types": [
+            "update"
+          ],
+          "kinds": [
             "update"
           ]
         },
@@ -1223,17 +1757,30 @@
           "version": "1.0.11",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.10",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.9",
           "types": [
+            "security",
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "security",
             "bug",
             "update"
@@ -1244,11 +1791,18 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added"
           ]
         },
         {
           "version": "1.0.7",
           "types": [
+            "bug"
+          ],
+          "kinds": [
             "bug"
           ]
         },
@@ -1256,6 +1810,9 @@
           "version": "1.0.6",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
@@ -1263,12 +1820,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added"
           ]
         },
         {
           "version": "1.0.4",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
@@ -1276,11 +1840,18 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added"
           ]
         },
         {
           "version": "1.0.2",
           "types": [
+            "bug"
+          ],
+          "kinds": [
             "bug"
           ]
         },
@@ -1289,12 +1860,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -1315,6 +1893,9 @@
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -1335,12 +1916,21 @@
           "version": "1.0.1",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "security",
+            "update"
+          ],
+          "kinds": [
+            "security",
+            "added",
             "update"
           ]
         }
@@ -1362,12 +1952,19 @@
           "version": "1.1.2",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.1.1",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
@@ -1375,11 +1972,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.6",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -1389,12 +1995,21 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.4",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         },
@@ -1403,11 +2018,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.2",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -1416,11 +2040,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         }
@@ -1443,11 +2075,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.1",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -1455,6 +2096,11 @@
           "version": "1.0.0",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         }
@@ -1477,6 +2123,10 @@
           "types": [
             "security",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "added"
           ]
         }
       ],
@@ -1498,12 +2148,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -1524,11 +2181,18 @@
           "version": "1.0.5",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.4",
           "types": [
+            "update"
+          ],
+          "kinds": [
             "update"
           ]
         },
@@ -1537,11 +2201,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.2",
           "types": [
+            "bug"
+          ],
+          "kinds": [
             "bug"
           ]
         },
@@ -1550,11 +2222,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
+            "update"
+          ],
+          "kinds": [
             "update"
           ]
         }
@@ -1570,16 +2250,33 @@
       "repo": "wp-plugin-kashiwazaki-seo-poll",
       "type": "plugin",
       "name": "Kashiwazaki Seo Poll",
-      "latest_version": "1.0.8",
-      "last_updated": "2026-12-28T07:14:30Z",
-      "changelog": "# Changelog\n\nAll notable changes to this project will be documented in this file.\n\nThe format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),\nand this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\n\n## [Unreleased]\n\n## [1.0.8] - 2026-12-28\n\n### Added\n- 「記事への埋め込み専用」の設定。編集画面の「ショートコードと掲載ページ」ボックスでチェックを入れて公開（更新）すると、公開範囲が「非公開」になり、ショートコードを貼った記事にだけ表示される。データセットページ・一覧・データファイル・サイトマップ・構造化データには出ない（公開中のデータセットに付けたときは、データファイルを削除しサイトマップから外す）\n- 埋め込み専用のデータセットは、記事の表示に詳細ページへのリンクと形式別のダウンロードを出さず、グラフの下の合計を「合計 N 票」と表示\n- データセット一覧のタイトルの横に「埋め込み専用」を表示\n\n### Fixed\n- キーワード欄に空の項目や同じ語が混ざっていると、データセットページの構造化データのキーワードが正しい一覧の形にならない問題を修正\n\n## [1.0.7] - 2026-10-04\n\n### Added\n- 編集画面の「投票数」ボックスで、選択肢ごとの投票数を直接編集できる機能。書き換えた選択肢だけを保存し、編集中に入った他の選択肢の票は残す。0〜999,999,999 の整数のみ受け付け、選択肢の変更と同時の編集は保存しない（結果を通知で表示）\n- 投票の受付を締め切る（ロック）・再開する機能。編集画面の「投票の受付と集計」ボックスと、一覧の行操作「受付を締め切る／受付を再開」から切り替え可能。締め切り中は新しい投票を受け付けず、埋め込み（ショートコード）にはグラフとデータセット詳細ページへのリンクだけを表示\n- データセット一覧に「受付」「総投票数」列を追加\n- 編集画面にショートコードのコピーボタン、投票数の割合・合計のその場での再計算、詳細な説明の文字数表示を追加\n- 基本設定に「連絡先メールアドレス（構造化データに組織のメールアドレスを含める）」を追加\n\n### Changed\n- 管理メニューを左メニュー「Kashiwazaki SEO Poll」1つに整理し、データセット一覧と基本設定を画面上部のタブで切り替える形に変更（離れた位置にあった「データセット」メニューを統合）\n- 編集画面のプラグインの入力欄を、タイトル直下（設問と選択肢・投票数・データセット情報・ショートコードと掲載ページ）と右列の上部（投票の受付と集計）に集約し、位置を固定\n- 基本設定画面の項目名・説明を日本語に整理し、メンテナンス操作（投票制限の解除・サイトマップ・データファイルの一括生成）をカードにまとめた\n- 集計の「最終更新」を、最新の投票時刻と投票数を編集した時刻の新しい方で表示\n- 構造化データへの組織のメールアドレスの出力を、「連絡先メールアドレス」を ON にしたときだけに変更（既定は OFF。更新したサイトも OFF になるため、出力を続ける場合は ON にする）\n- 投票・選択肢の変更・投票数の編集・集計データの全削除・受付の切り替え・編集画面の設定の保存を、データセット単位の 1 つの保存処理にまとめた。同時の操作と重ならないよう順番に処理し、保存後に読み直して確かめ、失敗したときは元に戻す（戻せなかった場合や、保存が途中で止まった場合は管理画面に確認の通知を表示）。他の処理と重なって待ちきれないときは保存せずに通知する\n- 編集画面を開いた後に別の画面で設定が変わった場合や、画面の読み込みに失敗して空の欄が表示された場合は、古い内容や空の内容で上書きしないよう、選択肢・投票数・データセット情報・受付の状態の保存を見送って通知する（同じ画面でプレビューした後の保存は通常どおり保存する）\n- データセット専用サイトマップに詳細ページを追加\n- 投票の直後にデータファイルを作り直せなかった場合は、少し後に作り直しを予約する\n- データファイルの書き込みを一時ファイル経由に変更し、書き込み途中の失敗でファイルが壊れないようにした\n- 動作に必要な WordPress の最低バージョンを 5.6 に変更\n\n### Fixed\n- パスワード保護・下書き・非公開・ゴミ箱・削除したデータセットの集計結果やデータファイル、サイトマップの記載が公開されたまま残る問題を修正（公開状態の変化に合わせて作成・削除し、削除できなかった場合は管理画面に表示）\n- データセットページの「掲載中のページ」に、一般公開されていない投稿（パターンなど）のタイトルが表示される問題を修正\n- 同時に投票されたときや保存が途中で失敗したときに、票や投票済みの記録が失われる、片方だけ保存される問題を修正\n- 投票フォームを開いた後に選択肢が並べ替えられると、別の選択肢に票が入る問題を修正（変更されていたら再読み込みを案内）\n- 集計データの全削除の直後に、同じ人が 2 回投票できる場合がある問題を修正\n- データベースの読み取りが一時的に失敗したときに、0 票のデータファイルを作ったり、締め切った投票を受け付けたりする問題を修正\n- 公開したときにデータファイルが作られない、タイトルやライセンスだけを変更したときにデータファイルが古いまま残る問題を修正\n- 絵文字など 4 バイト文字を、対応していないデータベースで選択肢・説明・キーワードに使うと保存できない問題、データファイルから消える問題を修正\n- YAML で引用符や空の選択肢が正しく出力されない問題、1つの選択肢が全票のときに SVG の円グラフが描かれない問題を修正\n- データファイルの一括生成とサイトマップの再生成で、書き込みに失敗しても完了と表示される問題、操作後にページを再読み込みすると同じ操作が再実行される問題を修正\n- 詳細ページの構造化データの更新日時（dateModified）がページを表示した時刻になる問題、編集画面の「バージョン」が反映されない問題、記事に置いた投票の構造化データでキーワードと地理的範囲が使われない問題を修正\n- 公開ページで管理画面用の関数（get_plugin_data）を呼んでいたため、環境によってはページが表示できなくなるおそれがあった問題を修正\n- データセットページの表示時に PHP の警告が出る問題を修正\n- 他のプラグインと組み合わせたとき、公開済みのデータセットを下書きに戻せない場合がある問題を修正\n- 保存時の入力値の扱いを見直し、特定の記号を含む文字が変わる場合がある問題を修正\n- 同じ文字の選択肢を複数行入力すると別々に表示され、票が片方にだけ付く問題を修正（1つにまとめる）\n- 「使用記事」で並べ替えると未集計のデータセットが一覧から消える問題、「表示」リンク、掲載記事の検出（番号の前方一致で別の投票の記事が混ざる）、編集画面の掲載中のページで閲覧権限のない記事が見える問題を修正\n- カラーテーマがデータセット一覧ページに反映されない問題を修正し、選択肢の説明を実際の表示に合わせた\n- 同じ投票を1ページに2つ置いたとき、2つ目の「グラフをダウンロード」が正しく動かない問題を修正\n- 編集画面で受付を締め切る・再開したときに通知が出ない問題を修正\n\n### Removed\n- 使われていない処理（旧保存処理、未使用の表示関数、形式別ページの表示されないグラフ）を削除\n\n### Documentation\n- マニュアル（docs）を全面的に拡充。全画面・全項目・全メッセージの説明、画面写真、図解を追加\n\n## [1.0.6] - 2026-07-01\n\n### Fixed\n- 1.0.5 以前からの更新時に集計データファイルが再生成されず、データセットページやダウンロードが 404（ソフト404含む）になる問題を修正。旧版（1.0.4 以前）はデータファイルをプラグインフォルダ内に保存していたため、WordPress の更新（旧フォルダ削除）でファイルが失われ、1.0.5 の「コピー移行」方式では復旧できなかった。更新後、DB に残る投票データから全公開分のデータファイルと専用サイトマップを自動的に再生成する方式に変更（バックグラウンド実行と管理画面アクセス時の実行の両経路で復旧。全形式が揃うまで一定間隔で再試行。投票データには影響しない）\n\n## [1.0.5] - 2026-07-01\n\n### Security\n- 構造化データ（JSON-LD）およびスクリプトへの出力エスケープを強化し、クロスサイトスクリプティング（XSS）を防止\n- CSVダウンロードの数式インジェクション（=、+、-、@ で始まるセル）を無害化\n- ショートコード掲載ページ一覧の公開表示を公開済み投稿のみに限定（未公開投稿の情報漏洩を防止）\n- キャッシュクリアのリダイレクトを wp_safe_redirect に変更（オープンリダイレクト対策）\n- global $post 不在時の URL 生成を home_url 基",
-      "is_security": false,
+      "latest_version": "1.0.9",
+      "last_updated": "2026-12-30T13:22:50Z",
+      "changelog": "# Changelog\n\nAll notable changes to this project will be documented in this file.\n\nThe format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),\nand this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\n\n## [Unreleased]\n\n## [1.0.9] - 2026-12-30\n\n### Security\n- データセット一覧で、ほかの人が作った下書きなど公開していないデータセットの総投票数とキーワードが、編集できない人（寄稿者・投稿者）にも見えていた問題を修正。編集できない人には「—」と表示する\n- URL の規則を作り直すためのデバッグ用の処理に、操作した本人かどうかの確認が無かった問題を修正。使わない処理なので削除した\n\n### Fixed\n- 同じ端末でも IPv6 の IP アドレスの後ろ半分が変わると、もう一度投票できることがある問題を修正。IPv6 は回線を表す前半分（64 ビット）で見分ける。以前の番号で記録した投票も、同じ見分け方で判定する\n- 同期パターンの中に投票を入れたとき、そのパターンを使っている記事が「使用記事」「掲載中のページ」に出ない問題を修正。パターンの中のパターンも数える\n- マルチサイトで、データセット専用サイトマップを全サイトで取り合い、別のサイトの内容になる問題を修正。サイトごとに作る\n- WordPress を別のフォルダに置いているサイトで、データセット専用サイトマップが、案内している URL で開けない問題を修正\n- サイトのいちばん上のフォルダに書き込めないとき、データセット専用サイトマップが作られない問題を修正。アップロード用のフォルダに置き、同じ URL で開けるようにした\n- URL スラッグが「datasets」の固定ページや記事が、データセット一覧と重なって表示されない問題に対応。管理画面で知らせ、新しく作るページは別の URL になるようにした\n- マルチサイトで、ネットワーク全体でプラグインを停止・削除したとき、最初のサイトしか片付けていなかった問題を修正\n- Cloudflare を通しているサイトで、別の来訪者が「既に投票しています」と判定され、投票できないことがある問題を修正。接続元が Cloudflare の公開している範囲のときは、Cloudflare が伝える来訪者の接続元で判定する（設定は不要。Cloudflare 以外のプロキシは、これまでどおり `KASHIWAZAKI_POLL_TRUST_PROXY` で有効にする）\n- データファイル（CSV・XML・YAML・JSON・SVG）の著作権の行から「All Rights Reserved」を削除。クリエイティブ・コモンズなどのライセンスの行と食い違っていた。作成済みのファイルは、次の投票・更新のとき、または基本設定の「データファイルを一括生成する」で新しい表記になる\n- スマートフォンなど幅の狭い画面で、大きなグラフの凡例の左右が切れる問題、選択肢が多いと凡例の下が切れる問題、投票前の小さなグラフの円の下が切れる問題を修正\n- SVG の図で、長い設問・選択肢の両端が切れる問題、選択肢が多いと凡例の下が切れる問題、選択肢が 11 個以上のとき同じ色が重なる問題を修正。作成済みのファイルは、次の投票・更新のとき、または「データファイルを一括生成する」で新しい図になる\n- 形式別ページ（SVG）で、幅の狭い画面では図の右側が切れる問題を修正\n- データセット一覧ページの構造化データ（DataCatalog）が、各データセットのライセンス設定に関係なく CC BY 4.0 を名乗っていた問題を修正。ライセンスはデータセットごとに出力する\n- 詳細ページの構造化データで、所属先のデータカタログ名が一覧ページと異なっていた問題を修正\n- 記事に埋め込んだ投票の構造化データに、詳細ページにある更新日・調査期間・バージョン・所属カタログなどが含まれていなかった問題、説明が未入力のとき空の説明を出していた問題を修正\n- 作成者に「個人」を選んで名前が未入力のとき、構造化データの作成者が「Unknown」になる問題を修正（組織の情報を使う）\n- データセットのページの言語の指定（DC.language）と、一覧の構造化データの言語（inLanguage）が日本語に固定されていた問題を修正。サイトの言語を使う\n- 基本設定を一度も保存していないとき、「プラグイン作者情報」が OFF でも構造化データに出ることがある問題を修正\n- データセット一覧で、存在しないページ番号の URL が空の一覧を表示する問題を修正（404 を返す）。1 ページ目の別の URL（/datasets/page-1/）は、ページ番号の無い URL へ転送する\n- データセット一覧の 2 ページ目以降の正規の URL（canonical）が 1 ページ目を指していた問題、ページのタイトルと説明が全ページで同じだった問題を修正\n- データセットのページで、タイトル・canonical・robots のタグが二重に出ることがある問題を修正。検索エンジンへの表示を止める設定をしたサイトで、逆の指定が出ていた\n- データセットの一覧と形式別ページで、テーマやほかのプラグインが出す説明（description）・canonical と二重になる問題を修正。このプラグインが出すものだけを残す\n- 票数を管理画面で入力したデータセットのページに、票があるのに「まだ投票がありません」と表示される問題を修正\n- ブロックテーマで、データセットのページにサイトのヘッダー・フッターが表示されない問題を修正\n- テーマによって、「集計データを拡大」「グラフをダウンロード」などのボタンや見出しの文字が背景に重なって読めなくなる問題を修正\n- 要約の自動作成などで記事の本文が先に組み立てられるサイトで、グラフが表示されず投票できない問題を修正\n- 不正な形の値を送ると、選んでいない選択肢に票が入ることがある問題を修正\n- 管理画面を幅の狭い画面で開くと、投票数の表の選択肢が 1 文字ずつ折り返される問題、データセット一覧でタイトルの列が細くなる問題を修正\n- 基本設定で作成者の種類を切り替えたとき、使わない項目の見出しだけが残る問題を修正\n- プラグインを停止したあとも、/datasets/ 以下の URL がトップページなどを表示することがある問題を修正\n\n### Changed\n- グラフを描く部品（Chart.js・chartjs-plugin-datalabels）をプラグインに同梱。外部の配信元に接続しなくなった\n- 投票の確認が通らないときのメッセージを「ページの有効期限が切れています。ページを再読み込みしてから、もう一度投票してください。」に変更（これまでは「不正なリクエストです。（nonce）」）\n- JavaScript が動かない環境では、集計結果の表を表示。RSS などのフィードでは、設問と記事へのリンクだけを出力\n- プラグインを削除したとき、データセット専用サイトマップと一時的な記録・予約を消すように変更。投票データ・設定・データファイルは残る\n- 説明書（docs）の図を軽くし、配布の ZIP を約 32MB から約 17MB に縮小。アップロードの上限が小さいサーバーで、管理画面から入れられないことがあったため\n\n## [1.0.8] - 2026-12-28\n\n### Added\n- 「記事への埋め込み専用」の設定。編集画面の「ショートコードと掲載ページ」ボックスでチェックを入れて公開（更新）すると、公開範囲が「非公開」になり、ショートコードを貼った記事にだけ表示される。データセットページ・一覧・データファイル・サイトマップ・構造化データには出ない（公開中のデータセットに付けたときは、データファイルを削除しサイトマップから外す）\n- 埋め込み専用のデータセットは、記事の表示に詳細ページへのリンクと形式別のダウンロードを出さず、グラフの下の合計を「合計 N 票」と表示\n- データセット一覧のタイトルの横に「埋め込み専用」を表示\n\n### Fixed\n- キーワード欄に空の項目や同じ語が混ざっていると、データセットページの構造化データのキーワードが正しい一覧の形にならない問題を修正\n\n## [1.0.7] - 2026-10-04\n\n### Added\n- 編集画面の「投票数」ボックスで、選択肢ごとの投票数を直接編集できる機能。書き換えた選択肢だけを保存し、編集中に入った他の選択肢の票は残す。0〜999,999,999 の整数のみ受け付け、選択肢の変更と同時の編集は保存しない（結果を通知で表示）\n- 投票の受付を締め切る（ロック）・再開する機能。編集画面の「投票の受付と集計」ボックスと、一覧の行操作「受付を締め切る／受付を再開」から切り替え可能。締め切り中は新しい投票を受け付けず、埋め込み（ショートコード）にはグラフとデータセット詳細ページへのリンクだけを表示\n- データセット一覧に「受付」「総投票数」列を追加\n- 編集画面にショートコードのコピーボタン、投票",
+      "is_security": true,
       "versions": [
+        {
+          "version": "1.0.9",
+          "types": [
+            "security",
+            "bug",
+            "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "update"
+          ]
+        },
         {
           "version": "1.0.8",
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added"
           ]
         },
         {
@@ -1587,11 +2284,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.6",
           "types": [
+            "bug"
+          ],
+          "kinds": [
             "bug"
           ]
         },
@@ -1601,11 +2306,19 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.4",
           "types": [
+            "update"
+          ],
+          "kinds": [
             "update"
           ]
         },
@@ -1613,17 +2326,26 @@
           "version": "1.0.3",
           "types": [
             "bug"
+          ],
+          "kinds": [
+            "bug"
           ]
         },
         {
           "version": "1.0.2",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
           "version": "1.0.1",
           "types": [
+            "bug"
+          ],
+          "kinds": [
             "bug"
           ]
         },
@@ -1631,11 +2353,15 @@
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         }
       ],
       "html_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-poll",
-      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-poll/archive/refs/tags/v1.0.8-dev.zip"
+      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-poll/archive/refs/tags/v1.0.9-dev.zip"
     },
     {
       "slug": "wp-plugin-kashiwazaki-seo-preprint-landing-page-generator",
@@ -1652,6 +2378,10 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
@@ -1659,6 +2389,10 @@
           "types": [
             "security",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "added"
           ]
         }
       ],
@@ -1680,11 +2414,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.3",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -1694,11 +2436,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.1",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -1706,6 +2457,9 @@
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -1727,11 +2481,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.3",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -1741,6 +2504,10 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
@@ -1748,11 +2515,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         }
@@ -1775,12 +2550,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -1803,6 +2586,12 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
@@ -1811,11 +2600,22 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.3",
           "types": [
+            "security",
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "security",
             "bug",
             "update"
@@ -1827,11 +2627,19 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.1",
           "types": [
+            "bug"
+          ],
+          "kinds": [
             "bug"
           ]
         },
@@ -1839,6 +2647,11 @@
           "version": "1.0.0",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         }
@@ -1860,12 +2673,19 @@
           "version": "1.0.1",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -1890,17 +2710,29 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.3",
           "types": [
             "bug"
+          ],
+          "kinds": [
+            "bug"
           ]
         },
         {
           "version": "1.0.2",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -1909,11 +2741,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         }
@@ -1935,6 +2775,9 @@
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -1955,11 +2798,17 @@
           "version": "1.0.3",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "update"
           ]
         },
         {
           "version": "1.0.2",
           "types": [
+            "bug"
+          ],
+          "kinds": [
             "bug"
           ]
         },
@@ -1968,11 +2817,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         }
@@ -1997,6 +2854,9 @@
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -2017,12 +2877,18 @@
           "version": "1.0.1",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -2043,6 +2909,9 @@
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -2063,6 +2932,9 @@
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
@@ -2083,12 +2955,21 @@
           "version": "1.0.1",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         }
@@ -2110,6 +2991,9 @@
           "version": "1.0.2",
           "types": [
             "bug"
+          ],
+          "kinds": [
+            "bug"
           ]
         },
         {
@@ -2117,11 +3001,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         }
@@ -2134,15 +3027,30 @@
       "repo": "wp-plugin-kashiwazaki-seo-tubelist-shortcode",
       "type": "plugin",
       "name": "Kashiwazaki Seo Tubelist Shortcode",
-      "latest_version": "1.0.4",
-      "last_updated": "2026-12-23T06:28:18Z",
-      "changelog": "# Changelog\n\nこのプロジェクトに対するすべての注目すべき変更は、このファイルに記録されます。\n\n形式は [Keep a Changelog](https://keepachangelog.com/ja/1.0.0/) に準拠し、バージョニングは [Semantic Versioning](https://semver.org/lang/ja/) に従います。\n\n## [1.0.4] - 2026-12-22\n\n### Added\n\n- 動画が 500 本を超えるチャンネル・プレイリストでは、続きを WordPress の定期処理（WP-Cron）で裏で読む仕組みを追加。読み終わるまでは、そこまでに読めた動画の中から選び、編集できる人にだけ、いま何件目まで読んだかを知らせる。読み終わった一覧は 1 日 1 回読み直す\n\n### Changed\n\n- `order=\"random\"` は、表示のたびに選び直す。候補（50〜200 件）を保存しておいて選ぶため、YouTube への問い合わせは増えない。候補は `cache` の時間ごとに、全部の動画から選び直す\n- 並び順の `popular` / `likes` / `comments` / `oldest` / `random` と、プレイリストの `newest` は、全部の動画を読むため、API の枠を 50 本ごとに約 2 ユニット使う（500 本のチャンネルで 1 回の取得あたり約 20 ユニット）\n- プレイリストの同じ動画は、どの並び順でも 1 回だけ並べる。`order=\"manual\"` で、同じ動画を 2 回出すためにプレイリストへ 2 回登録していた場合も、1 回だけになる\n\n### Fixed\n\n- `popular` / `likes` / `comments` / `random` が、取得元の先頭から `count` の 3 倍（最大 200 件）の中からしか選んでいなかったのを修正。取得元の全部の動画から選ぶ\n- `oldest` が、取得元の先頭から `count` 件を古い順に並べ替えただけだったのを修正。全部の動画の中で古いものから並べる\n- `type` で種類を絞るとき、先頭から 200 件までしか探さなかったのを修正。`count` 件そろうか最後の動画まで探す\n- プレイリストの `newest` が、先頭から `count` 件を新しい順に並べ替えただけだったのを修正。プレイリスト全体の中で新しいものから並べる\n- 非公開・削除済みの動画があると、その分だけ表示する件数が `count` より少なくなるのを修正\n- `order` / `mode` を大文字で書いたり、`order` / `mode` / `jsonld` の値の前後に空白が入ったりすると、指定が無視されて既定の動きになるのを修正\n- 日本語などのハンドルが「形式が不正」になるのを修正。ブラウザからコピーした `%E3%81...` の形のハンドルにも対応\n- 日付の HTML の `datetime` が世界標準時の日付になり、画面の日付と 1 日ずれることがあったのを修正\n- JSON-LD の `contentUrl` に視聴ページの URL を入れていたのを修正（`contentUrl` は動画ファイルの URL を入れる項目のため出力しない。`embedUrl` は今までどおり）\n- Redis などの永続オブジェクトキャッシュを使うサイトで、「キャッシュをすべてクリア」を押しても前の一覧が残るのを修正\n\n## [1.0.3] - 2026-12-21\n\n### Added\n\n- 並び順 `order=\"likes\"`（いいね数の多い順）と `order=\"comments\"`（コメント数の多い順）を追加。`popular` と同じく、取得元の先頭から `count` の 3 倍（最大 200 件）を取得した中で並べる\n- いいね数・コメント数を取得できない動画（公開していない、コメントを受け付けていないなど）は、0 件の動画より後ろに置く\n- 同じ動画が 2 回登録されたプレイリストでは、`likes` / `comments` は 1 回だけ並べる（ほかの並び順の扱いは変わらない）\n- ショートの動画に、サムネイルの左上の目印「ショート」を追加。どの表示モードでも、設定なしで表示する。右下の再生時間とは重ならない\n- 目印の色を変える CSS カスタムプロパティ `--kstls-short-bg` / `--kstls-short-color` を追加\n\n### Changed\n\n- プラグインを更新したあとは、前のバージョンが作った取得結果のキャッシュを使わず、取り直すように変更\n\n### Fixed\n\n- YouTube Data API が動画の詳細を要求と違う順で返すと、プレイリストの並び（`manual` で使う順）が崩れることがあったのを修正\n- ページネーションのページ数が 8 以上のとき、ページを進めても数字ボタンが変わらず、表示中のページの印（`aria-current` を含む）が消えていたのを修正\n- マニュアル（`docs/`）をスマートフォンの幅で見ると、表や長いコードが画面の横にはみ出していたのを修正\n- ショートコードを囲む要素に `kstls-no-dark` クラスを付けても、ダークモードの配色が無効にならなかったのを修正\n- マニュアルと README の CSS カスタムプロパティの説明の誤り（個数・用途・列数とタイトルの行数の指定方法）を修正\n- 説明の誤り（カルーセルの 641〜900px の幅、`type` で絞り込むときに読む順、`manual` のプレイリストの順、カルーセルでの `per_page` の働きと矢印ボタンの位置、グリッドの概要文の動作）を修正\n\n### Removed\n\n- 指定しても表示に反映されなかった CSS カスタムプロパティ `--kstls-error-bg` / `--kstls-error-border` を削除（エラー表示の見た目は変わらない）\n\n## [1.0.2] - 2026-12-15\n\n### Added\n\n- 表示する動画の種類を選ぶ属性 `type` を追加。`all`（両方・既定）/ `video`（ショート以外の動画だけ）/ `shorts`（ショートだけ）\n- ショートの判定: 正方形か縦長で 3 分以内（2024年10月15日より前に公開された動画は 1 分以内）。YouTube ヘルプ「3 分間の YouTube ショートについて」の分類に合わせ、YouTube Data API の `player.embedWidth` / `player.embedHeight`（縦横比）と `contentDetails.duration`（長さ）で判定\n- `type` で絞り込むときは、絞り込んだあとに `count` 件そろうまで、プレイリストの先頭から 50 件ずつ読み進める（最大 200 件）\n\n### Changed\n\n- 動画の詳細の取得（`videos.list`）で `player` パートも取得するように変更（クォータの消費は 1 回 1 ユニットのまま）\n\n### Fixed\n\n- データベースの文字コードが utf8（utf8mb3）のとき、題名や説明に絵文字などの 4 バイト文字を含む一覧のキャッシュが保存できず、表示のたびに YouTube Data API を呼んでいた不具合を修正（キャッシュを JSON 文字列で保存するように変更）\n\n## [1.0.1] - 2026-06-10\n\n### Added\n\n- 単発動画指定に対応: 取得元属性 `video` を追加。動画ID（11文字）または動画URL（`watch?v=` / `youtu.be` / `shorts` / `embed` / `live` 形式）をカンマ区切りで複数指定可能（最大200件、重複は自動除去）\n- `video` 指定時のスマートデフォルト: `count` 未指定なら指定した動画を全件表示、`order` 未指定なら記述順を維持\n- 並び順 `order=\"manual\"` を追加（取得元の並び順を維持。`video` は記述順、`playlist` は登録順）\n- エディタ経由で `&` が `&amp;` にエスケープされた動画URLにも対応\n\n### Changed\n\n- 取得元の優先順位（`video` > `playlist` > `handle` > `channel`）を実装とドキュメントで統一。`video` 指定時は他の取得元の形式チェックをスキップし、宣言した優先順位どおりに解決するよう修正\n\n### Security\n\n- JSON-LD 構造化データ出力時のスラッシュエスケープを有効化し、動画説明文に含まれる `</script>` によるスクリプト挿入（クロスサイトスクリプティング）を防止\n- `video` 属性の動画URLに YouTube ドメイン（`youtube.com` / `youtu.be`）のホスト検証を追加し、非 YouTube ホストからの動画ID抽出を防止\n\n## [1.0.0] - 2026-05-19\n\n### Added\n\n#### ショートコード機能\n- ショートコード `[ks_tubeli",
+      "latest_version": "1.0.5",
+      "last_updated": "2026-12-30T12:45:11Z",
+      "changelog": "# Changelog\n\nこのプロジェクトに対するすべての注目すべき変更は、このファイルに記録されます。\n\n形式は [Keep a Changelog](https://keepachangelog.com/ja/1.0.0/) に準拠し、バージョニングは [Semantic Versioning](https://semver.org/lang/ja/) に従います。\n\n## [1.0.5] - 2026-12-30\n\n### Added\n\n- 動画ごとの個別ページを追加（管理画面の「個別ページ」タブ。初期設定ではオフ）。一覧に出ている動画 1 本につき 1 ページを自動で作る\n  - 置き場所のディレクトリを設定できる（初期値は `video`。空にするとサイトの直下）。同じ URL に前からある固定ページ・投稿は、そのまま表示される\n  - ページには、動画・公開日・長さ・再生回数・チャンネル・目次・編集画面で書いた本文・YouTube の説明文・文字起こし・「YouTube で見る」ボタンを出す\n  - 目次は、YouTube の説明文に書かれた時刻（`0:00 見出し` の形）から自動で作る。押すと、その場面から再生する。編集画面で手入力もできる\n  - 検索エンジン向けに、`description`・OGP（`og:type=video.other`・`og:video`・`og:image`・`video:duration` など）・X のカード・robots の `max-video-preview:-1` を出す\n  - JSON-LD で `VideoObject`（目次のある動画は場面ごとの `Clip`、無い動画は `SeekToAction`）・`WebPage`・`BreadcrumbList` を出す。テーマやほかのプラグインが同じ項目を出しているときは、その項目は出さない\n  - 動画の情報は 1 日 1 回取り直す。YouTube で見られなくなった動画のページは、「公開されていません」と出して noindex にする\n  - 新しく作るページの状態（下書き・公開）を選べる。「一覧の動画から、まだ無いページを作る」「下書きをすべて公開する」「動画の情報を取り直す」のボタンを追加\n- ショートコードに `pages` 属性を追加。`pages=\"no\"` で、その一覧の動画は個別ページを作らず、YouTube へリンクする\n- フィルター `kashiwazaki_seo_tubelist_shortcode_page_schema` を追加（個別ページの構造化データを変える）\n\n### Changed\n\n- 公開中の個別ページがある動画は、一覧のリンク先が個別ページになる（同じタブで開く）。`jsonld=\"yes\"` の `VideoObject` には、個別ページの `url` を足す。個別ページを使わないサイトの動きは変わらない\n- プラグインを削除するとき、作った個別ページは残す（「個別ページ」タブの設定で、一緒に消すこともできる）\n- マニュアル（`docs/`）を全面的に作り直し、画面の写真と、目的別・項目別の説明を増やした\n- 動作確認を WordPress 7.2 まで広げた\n\n## [1.0.4] - 2026-12-22\n\n### Added\n\n- 動画が 500 本を超えるチャンネル・プレイリストでは、続きを WordPress の定期処理（WP-Cron）で裏で読む仕組みを追加。読み終わるまでは、そこまでに読めた動画の中から選び、編集できる人にだけ、いま何件目まで読んだかを知らせる。読み終わった一覧は 1 日 1 回読み直す\n\n### Changed\n\n- `order=\"random\"` は、表示のたびに選び直す。候補（50〜200 件）を保存しておいて選ぶため、YouTube への問い合わせは増えない。候補は `cache` の時間ごとに、全部の動画から選び直す\n- 並び順の `popular` / `likes` / `comments` / `oldest` / `random` と、プレイリストの `newest` は、全部の動画を読むため、API の枠を 50 本ごとに約 2 ユニット使う（500 本のチャンネルで 1 回の取得あたり約 20 ユニット）\n- プレイリストの同じ動画は、どの並び順でも 1 回だけ並べる。`order=\"manual\"` で、同じ動画を 2 回出すためにプレイリストへ 2 回登録していた場合も、1 回だけになる\n\n### Fixed\n\n- `popular` / `likes` / `comments` / `random` が、取得元の先頭から `count` の 3 倍（最大 200 件）の中からしか選んでいなかったのを修正。取得元の全部の動画から選ぶ\n- `oldest` が、取得元の先頭から `count` 件を古い順に並べ替えただけだったのを修正。全部の動画の中で古いものから並べる\n- `type` で種類を絞るとき、先頭から 200 件までしか探さなかったのを修正。`count` 件そろうか最後の動画まで探す\n- プレイリストの `newest` が、先頭から `count` 件を新しい順に並べ替えただけだったのを修正。プレイリスト全体の中で新しいものから並べる\n- 非公開・削除済みの動画があると、その分だけ表示する件数が `count` より少なくなるのを修正\n- `order` / `mode` を大文字で書いたり、`order` / `mode` / `jsonld` の値の前後に空白が入ったりすると、指定が無視されて既定の動きになるのを修正\n- 日本語などのハンドルが「形式が不正」になるのを修正。ブラウザからコピーした `%E3%81...` の形のハンドルにも対応\n- 日付の HTML の `datetime` が世界標準時の日付になり、画面の日付と 1 日ずれることがあったのを修正\n- JSON-LD の `contentUrl` に視聴ページの URL を入れていたのを修正（`contentUrl` は動画ファイルの URL を入れる項目のため出力しない。`embedUrl` は今までどおり）\n- Redis などの永続オブジェクトキャッシュを使うサイトで、「キャッシュをすべてクリア」を押しても前の一覧が残るのを修正\n\n## [1.0.3] - 2026-12-21\n\n### Added\n\n- 並び順 `order=\"likes\"`（いいね数の多い順）と `order=\"comments\"`（コメント数の多い順）を追加。`popular` と同じく、取得元の先頭から `count` の 3 倍（最大 200 件）を取得した中で並べる\n- いいね数・コメント数を取得できない動画（公開していない、コメントを受け付けていないなど）は、0 件の動画より後ろに置く\n- 同じ動画が 2 回登録されたプレイリストでは、`likes` / `comments` は 1 回だけ並べる（ほかの並び順の扱いは変わらない）\n- ショートの動画に、サムネイルの左上の目印「ショート」を追加。どの表示モードでも、設定なしで表示する。右下の再生時間とは重ならない\n- 目印の色を変える CSS カスタムプロパティ `--kstls-short-bg` / `--kstls-short-color` を追加\n\n### Changed\n\n- プラグインを更新したあとは、前のバージョンが作った取得結果のキャッシュを使わず、取り直すように変更\n\n### Fixed\n\n- YouTube Data API が動画の詳細を要求と違う順で返すと、プレイリストの並び（`manual` で使う順）が崩れることがあったのを修正\n- ページネーションのページ数が 8 以上のとき、ページを進めても数字ボタンが変わらず、表示中のページの印（`aria-current` を含む）が消えていたのを修正\n- マニュアル（`docs/`）をスマートフォンの幅で見ると、表や長いコードが画面の横にはみ出していたのを修正\n- ショートコードを囲む要素に `kstls-no-dark` クラスを付けても、ダークモードの配色が無効にならなかったのを修正\n- マニュアルと README の CSS カスタムプロパティの説明の誤り（個数・用途・列数とタイトルの行数の指定方法）を修正\n- 説明の誤り（カルーセルの 641〜900px の幅、`type` で絞り込むときに読む順、`manual` のプレイリストの順、カルーセルでの `per_page` の働きと矢印ボタンの位置、グリッドの概要文の動作）を修正\n\n### Removed\n\n- 指定しても表示に反映されなかった CSS カスタムプロパティ `--kstls-error-bg` / `--kstls-error-border` を削除（エラー表示の見た目は変わらない）\n\n## [1.0.2] - 2026-12-15\n\n### Added\n\n- 表示する動画の種類を選ぶ属性 `type` を追加。`all`（両方・既定）/ `video`（ショート以外の動画だけ）/ `shorts`（ショートだけ）\n- ショートの判定: 正方形か縦長で 3 分以内（2024年10月15日より前に公開された動画は 1 分以内）。YouTube ヘルプ「3 分間の Y",
       "is_security": false,
       "versions": [
+        {
+          "version": "1.0.5",
+          "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
+          ]
+        },
         {
           "version": "1.0.4",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         },
@@ -2151,12 +3059,22 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.2",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         },
@@ -2165,17 +3083,25 @@
           "types": [
             "security",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         }
       ],
       "html_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-tubelist-shortcode",
-      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-tubelist-shortcode/archive/refs/tags/v1.0.4-dev.zip"
+      "download_url": "https://github.com/TsuyoshiKashiwazaki/wp-plugin-kashiwazaki-seo-tubelist-shortcode/archive/refs/tags/v1.0.5-dev.zip"
     },
     {
       "slug": "wp-plugin-kashiwazaki-seo-universal-sitemap",
@@ -2192,11 +3118,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.4",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -2204,6 +3138,11 @@
           "version": "1.0.3",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         }
@@ -2227,11 +3166,21 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         }
@@ -2257,6 +3206,11 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
@@ -2264,11 +3218,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added"
           ]
         },
         {
           "version": "1.2.5",
           "types": [
+            "security",
+            "bug"
+          ],
+          "kinds": [
             "security",
             "bug"
           ]
@@ -2277,6 +3239,9 @@
           "version": "1.2.4",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
@@ -2285,6 +3250,11 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added"
           ]
         },
         {
@@ -2293,11 +3263,21 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.2.1",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -2308,11 +3288,21 @@
             "security",
             "bug",
             "update"
+          ],
+          "kinds": [
+            "security",
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.40",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -2321,12 +3311,21 @@
           "version": "1.0.39",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.38",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         },
@@ -2335,11 +3334,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.36",
           "types": [
+            "bug"
+          ],
+          "kinds": [
             "bug"
           ]
         },
@@ -2347,12 +3354,20 @@
           "version": "1.0.35",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
           "version": "1.0.34",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         },
@@ -2361,6 +3376,11 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
@@ -2368,23 +3388,38 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added"
           ]
         },
         {
           "version": "1.0.31",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
           "version": "1.0.30",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.29",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -2393,11 +3428,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.27",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -2406,11 +3450,19 @@
           "version": "1.0.26",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.25",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -2419,11 +3471,19 @@
           "version": "1.0.24",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.23",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -2433,6 +3493,11 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
@@ -2440,17 +3505,29 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.20",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added"
           ]
         },
         {
           "version": "1.0.19",
           "types": [
+            "bug",
+            "update"
+          ],
+          "kinds": [
             "bug",
             "update"
           ]
@@ -2460,12 +3537,22 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.17",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         },
@@ -2474,12 +3561,22 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.15",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         },
@@ -2488,17 +3585,29 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.13",
           "types": [
             "update"
+          ],
+          "kinds": [
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.12",
           "types": [
+            "update"
+          ],
+          "kinds": [
             "update"
           ]
         },
@@ -2507,11 +3616,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.10",
           "types": [
+            "bug"
+          ],
+          "kinds": [
             "bug"
           ]
         },
@@ -2520,12 +3637,22 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.8",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         },
@@ -2534,11 +3661,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.6",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -2547,11 +3683,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.4",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -2560,11 +3704,20 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.2",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         },
@@ -2573,11 +3726,19 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
+            "update"
+          ],
+          "kinds": [
+            "added",
             "update"
           ]
         }
@@ -2600,6 +3761,11 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
@@ -2607,12 +3773,22 @@
           "types": [
             "bug",
             "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
+            "update"
           ]
         },
         {
           "version": "1.0.0",
           "types": [
             "bug",
+            "update"
+          ],
+          "kinds": [
+            "bug",
+            "added",
             "update"
           ]
         }
